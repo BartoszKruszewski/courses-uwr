@@ -1,0 +1,40 @@
+_wandb:
+    value:
+        cli_version: 0.31.2
+        e:
+            01a22cf8-267a-7dcb-8964-0be69b1bcfed:
+                codePath: /Users/bartek/Projects/courses-uwr/Warsztat AI/Lista9.ipynb
+                codePathLocal: Lista9.ipynb
+                email: bartoszkruszewski03@gmail.com
+                executable: /Users/bartek/Projects/courses-uwr/Warsztat AI/.venv/bin/python
+                host: MacBook-Air-Bartek-2.local
+                os: macOS-26.5.1-arm64-arm-64bit-Mach-O
+                program: /Users/bartek/Projects/courses-uwr/Warsztat AI/Lista9.ipynb
+                python: CPython 3.13.2
+                root: /Users/bartek/Projects/courses-uwr/Warsztat AI
+                startedAt: "2026-11-30T14:59:50.000337Z"
+                writerId: 01a22cf8-267a-7dcb-8964-0be69b1bcfed
+        m: []
+        python_version: 3.13.2
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.13.2
+            "5": 0.31.2
+            "8":
+                - 1
+                - 2
+            "12": 0.31.2
+            "13": darwin-arm64
+learning_rate:
+    value: 0.15
+steps:
+    value: 30

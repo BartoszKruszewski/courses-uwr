@@ -1,0 +1,77 @@
+_wandb:
+    value:
+        cli_version: 0.31.2
+        e:
+            01a22cd4-a66e-7059-84d4-86303c349be5:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 7
+                    macModel: MacBookAir10,1
+                    memoryGb: 8
+                    name: Apple M1
+                    pcpuCores: 4
+                    ramTotalBytes: "8589934592"
+                    swapTotalBytes: "3221225472"
+                codePath: /Users/bartek/Projects/courses-uwr/Warsztat AI/Lista9.ipynb
+                codePathLocal: Lista9.ipynb
+                cpu:
+                    model: Apple M1
+                cpu_count: 8
+                cpu_count_logical: 8
+                disk:
+                    /:
+                        total: "245107195904"
+                        used: "225069887488"
+                email: bartoszkruszewski03@gmail.com
+                executable: /Users/bartek/Projects/courses-uwr/Warsztat AI/.venv/bin/python
+                host: MacBook-Air-Bartek-2.local
+                memory:
+                    total: "8589934592"
+                os: macOS-26.5.1-arm64-arm-64bit-Mach-O
+                program: /Users/bartek/Projects/courses-uwr/Warsztat AI/Lista9.ipynb
+                python: CPython 3.13.2
+                root: /Users/bartek/Projects/courses-uwr/Warsztat AI
+                startedAt: "2026-11-30T14:21:03.465040Z"
+                writerId: 01a22cd4-a66e-7059-84d4-86303c349be5
+        m: []
+        python_version: 3.13.2
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 1
+                - 2
+                - 13
+                - 15
+                - 16
+                - 62
+            "4": 3.13.2
+            "5": 0.31.2
+            "8":
+                - 1
+                - 2
+                - 16
+            "12": 0.31.2
+            "13": darwin-arm64
+architecture:
+    value: ConvNet
+batch_size:
+    value: 128
+dataset:
+    value: FashionMNIST
+epochs:
+    value: 3
+kernels:
+    value:
+        - 32
+        - 64
+learning_rate:
+    value: 0.001
+n_train:
+    value: 20000
+optimizer:
+    value: adam

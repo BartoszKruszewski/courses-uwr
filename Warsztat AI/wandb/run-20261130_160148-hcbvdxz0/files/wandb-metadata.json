@@ -1,0 +1,37 @@
+{
+  "os": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "python": "CPython 3.13.2",
+  "startedAt": "2026-11-30T15:01:48.648831Z",
+  "program": "/Users/bartek/Projects/courses-uwr/Warsztat AI/Lista9.ipynb",
+  "codePath": "/Users/bartek/Projects/courses-uwr/Warsztat AI/Lista9.ipynb",
+  "codePathLocal": "Lista9.ipynb",
+  "email": "bartoszkruszewski03@gmail.com",
+  "root": "/Users/bartek/Projects/courses-uwr/Warsztat AI",
+  "host": "MacBook-Air-Bartek-2.local",
+  "executable": "/Users/bartek/Projects/courses-uwr/Warsztat AI/.venv/bin/python",
+  "cpu_count": 8,
+  "cpu_count_logical": 8,
+  "disk": {
+    "/": {
+      "total": "245107195904",
+      "used": "222694830080"
+    }
+  },
+  "memory": {
+    "total": "8589934592"
+  },
+  "cpu": {
+    "model": "Apple M1"
+  },
+  "apple": {
+    "name": "Apple M1",
+    "ecpuCores": 4,
+    "pcpuCores": 4,
+    "gpuCores": 7,
+    "memoryGb": 8,
+    "swapTotalBytes": "3221225472",
+    "ramTotalBytes": "8589934592",
+    "macModel": "MacBookAir10,1"
+  },
+  "writerId": "01a22cf9-f5f4-7ab6-a1b9-a7a9752f9fa5"
+}
