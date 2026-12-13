@@ -348,16 +348,18 @@ style: |
 <div class="center">
 <div class="chips"><span class="chip"><img src="img/logos/amazon.png" class="wm">Q Developer</span><span class="chip"><img src="img/logos/openjdk.svg">Java</span></div>
 <div class="big">4 500</div>
-<div class="cap">lat pracy programistów zaoszczędzonych przy migracji aplikacji do nowszej wersji języka</div>
-<div class="cap2">Aktualizacja aplikacji do Javy 17: średnio z&nbsp;50 dni pracy do kilku godzin</div>
+<div class="cap">lat pracy programistów zaoszczędził według Amazona agent Q&nbsp;Developer przy przenoszeniu wewnętrznych aplikacji na Javę&nbsp;17</div>
+<div class="cap2">Ponad połowa produkcyjnych systemów Javy w&nbsp;Amazonie zaktualizowana w&nbsp;niecałe 6&nbsp;miesięcy. Jedna aplikacja: średnio z&nbsp;50 dni pracy do kilku godzin. 79% zmian wygenerowanych przez AI wdrożono bez poprawek.</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/linkedin.png">Andy Jassy (CEO Amazon), wpis na LinkedIn, sierpień 2024</div>
+<div class="src"><img class="sl" src="img/logos/linkedin.png">Andy Jassy (CEO Amazon), wpis na LinkedIn, sierpień 2024. Szacunek samego Amazona, który sprzedaje to narzędzie; brak niezależnej weryfikacji.</div>
 
 <!--
 - migracja do Javy 17
+- 4 500 lat = szacunek, nie pomiar
 - nudna, powtarzalna praca
 - łatwa weryfikacja: kompiluje się, testy
+- 79% zmian bez poprawek: reszta przez ludzi
 - idealne zadanie dla AI
 -->
 
@@ -633,21 +635,24 @@ style: |
 
 <!-- _class: s4 -->
 
-# Nowe dane: prawdopodobnie <em>przyspieszenie</em>, ale trudno to zmierzyć
+# Rok później: z&nbsp;AI prawdopodobnie <em>szybciej</em>, ale trudno to zmierzyć
+
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">II poł. 2025</span><span class="from"><img src="img/icons/database-g.svg">METR, powtórzenie badania z&nbsp;poprzedniego slajdu: 57 programistów, 800+ zadań</span></div>
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:420px"><div class="ico"><img src="img/icons/timer-b.svg"></div><div class="n">−18%</div><div class="l">czasu zadania u&nbsp;uczestników pierwszego badania<br><span class="muted">(przedział ufności: −38% do +9%)</span></div></div>
-<div class="stat" style="max-width:460px"><div class="ico o"><img src="img/icons/ban-o.svg"></div><div class="n o">30–50%</div><div class="l">uczestników nie zgłaszało niektórych zadań, bo <b>nie chcieli ich robić bez AI</b></div></div>
+<div class="stat" style="max-width:440px"><div class="ico"><img src="img/icons/timer-b.svg"></div><div class="n">18%</div><div class="l"><b>krótszy</b> czas zadania z&nbsp;AI u&nbsp;uczestników pierwszego badania<br><span class="muted">(przedział ufności: −38% do +9% czasu)</span></div></div>
+<div class="stat" style="max-width:460px"><div class="ico o"><img src="img/icons/ban-o.svg"></div><div class="n o">30–50%</div><div class="l">uczestników nie zgłaszało części zadań, bo <b>nie chcieli wylosować wariantu bez AI</b></div></div>
 </div>
-<div class="cap2" style="margin-top:30px">METR: „bardzo słaby dowód”. Badanie jest przeprojektowywane, bo grupa „bez AI” przestaje być możliwa.</div>
+<div class="cap2" style="margin-top:18px; max-width:1060px">METR: „bardzo słaby dowód”. Pominięte zadania to zapewne te, w&nbsp;których AI pomaga najbardziej, więc wynik raczej zaniża zysk. Badanie jest przeprojektowywane.</div>
 </div>
 
 <div class="src"><img class="sl" src="img/logos/metr.png">METR, „We are Changing our Developer Productivity Experiment Design”, 24.02.2026 (57 osób, 800+ zadań)</div>
 
 <!--
 - ci sami ludzie, rok później
-- wynik w granicach błędu
+- uwaga: tu 18% = szybciej (slajd wcześniej −19% = wolniej)
+- przedział obejmuje zero: wynik w granicach błędu
 - selekcja: zadań „bez AI” nie chcą
 - METR zmienia metodę badania
 -->
@@ -679,19 +684,22 @@ style: |
 
 <!-- _class: s4 -->
 
-# Coraz więcej kopiowania, coraz mniej <strong>refaktoryzacji</strong>
+# Wraz z&nbsp;AI w&nbsp;repozytoriach więcej kopiowania, mniej <strong>refaktoryzacji</strong>
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2022 – I poł. 2026</span><span class="from"><img src="img/icons/database-g.svg">GitClear, analiza zmian w&nbsp;repozytoriach</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2022 – I poł. 2026</span><span class="from"><img src="img/icons/database-g.svg">GitClear, analiza zmienionych linii w&nbsp;repozytoriach firm i&nbsp;open source</span></div>
 
 <div class="fig">
 
-![h:366](img/gitclear.png)
+![h:300](img/gitclear.png)
 
 </div>
 
-<div class="src">GitClear, „The Maintainability Gap: AI Code Quality in 2026” (623 mln zmian, 2023–2026); GitClear, „AI Copilot Code Quality” (2025). „Przeniesiony kod” to przybliżenie refaktoryzacji. Autor sprzedaje narzędzia do analizy kodu.</div>
+<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px"><b>Kopiuj-wklej</b>: dodane linie powielające kod, który już istnieje w&nbsp;repozytorium. <b>Przeniesiony kod</b>: linie przesunięte bez zmian w&nbsp;inne miejsce, typowy ślad refaktoryzacji. Obie wartości jako % wszystkich zmienionych linii w&nbsp;danym roku. To korelacja w&nbsp;czasie, nie dowód, że winne jest AI.</div>
+
+<div class="src">GitClear, „AI Copilot Code Quality” (2025): punkty 2022–2023; GitClear, „The Maintainability Gap: AI Code Quality in 2026” (623 mln zmian, 2023–2026): punkt 2026. Autor sprzedaje narzędzia do analizy kodu.</div>
 
 <!--
+- definicje: kopiuj-wklej vs przeniesione linie
 - łatwiej dopisać niż reużyć
 - duplikacja w górę
 - refaktoryzacja w dół
@@ -703,17 +711,19 @@ style: |
 
 <!-- _class: s4 -->
 
-# Kod z&nbsp;AI jest bezpieczny w <em>62%</em> przypadków, a&nbsp;przy XSS tylko w <strong>18%</strong>
+# Kod z&nbsp;AI unika podatności w <em>62%</em> zadań, a&nbsp;przy XSS tylko w <strong>18%</strong>
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">X 2026</span><span class="from"><img src="img/icons/database-g.svg">Veracode, testy 18 modeli w&nbsp;4 językach</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">X 2026</span><span class="from"><img src="img/icons/database-g.svg">Veracode, testy 18 modeli w&nbsp;4 językach (Java, Python, C#, JavaScript)</span></div>
 
 <div class="fig">
 
-![h:366](img/veracode.png)
+![h:320](img/veracode.png)
 
 </div>
 
-<div class="src"><img class="sl wm" src="img/logos/veracode.png">Veracode, GenAI Code Security Report – aktualizacja z&nbsp;29.10.2026 (18 modeli, 4 języki). W&nbsp;lipcu 2026: 56%. Najlepsze modele: 73%. Java: tylko 31%.</div>
+<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px">Każde zadanie da się rozwiązać bezpiecznie albo z&nbsp;podatnością danego typu (CWE). Wygenerowany kod sprawdza skaner statyczny. 62% to średnia po wszystkich modelach, zadaniach i&nbsp;językach; na wykresie wyniki dla typów podatności.</div>
+
+<div class="src"><img class="sl wm" src="img/logos/veracode.png">Veracode, GenAI Code Security Report – aktualizacja z&nbsp;29.10.2026 (18 modeli, 4 języki). Poprzednia edycja (VII 2026): 56%. Najlepsze modele: 73%. Java: tylko 31%.</div>
 
 <!--
 - jedna poprawna odpowiedź: dobrze
@@ -727,21 +737,24 @@ style: |
 
 <!-- _class: s4 -->
 
-# <strong>Slopsquatting</strong>: AI wymyśla pakiety, a&nbsp;atakujący je rejestrują
+# <strong>Slopsquatting</strong>: AI wymyśla nazwy pakietów, a&nbsp;atakujący je rejestrują
+
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2024</span><span class="from"><img src="img/icons/database-g.svg">Spracklen i&nbsp;in.: 16 modeli, 576 tys. próbek kodu w&nbsp;Pythonie i&nbsp;JavaScripcie</span></div>
 
 <div class="center">
-<div class="chips"><span class="chip"><img src="img/logos/npm.svg">npm</span><span class="chip"><img src="img/logos/pypi.svg">PyPI</span></div>
 <div class="stats">
-<div class="stat" style="max-width:440px"><div class="ico o"><img src="img/icons/package-x-o.svg"></div><div class="n o">19,7%</div><div class="l">pakietów polecanych w&nbsp;wygenerowanym kodzie <b>nie istnieje</b></div></div>
-<div class="stat" style="max-width:440px"><div class="ico"><img src="img/icons/key-round-b.svg"></div><div class="n sm">205 474</div><div class="l">unikalnych zmyślonych nazw, które może zająć atakujący</div></div>
+<div class="stat" style="max-width:440px"><div class="ico o"><img src="img/icons/package-x-o.svg"></div><div class="n o">19,7%</div><div class="l">pakietów użytych w&nbsp;wygenerowanym kodzie <b>nie istniało</b> w&nbsp;rejestrze</div><div class="chips" style="margin:12px 0 0"><span class="chip sm"><img src="img/logos/pypi.svg">PyPI</span><span class="chip sm"><img src="img/logos/npm.svg">npm</span></div></div>
+<div class="stat" style="max-width:440px"><div class="ico"><img src="img/icons/key-round-b.svg"></div><div class="n sm">205 474</div><div class="l">unikalnych zmyślonych nazw: pod każdą atakujący może wgrać złośliwy pakiet</div></div>
 </div>
-<div class="cap2" style="margin-top:34px">Modele komercyjne: co najmniej 5,2%, otwarte: 21,7%. Halucynacje się powtarzają, więc atakujący wie, które nazwy zarejestrować.</div>
+<div class="cap2" style="margin-top:24px; max-width:1080px">Średnio: modele komercyjne 5,2%, otwarte 21,7%. 43% zmyślonych nazw wracało we wszystkich 10 powtórzeniach promptu, więc atakujący wie, które zarejestrować.</div>
 </div>
 
 <div class="src"><img class="sl" src="img/logos/arxiv.svg">Spracklen i&nbsp;in., „We Have a&nbsp;Package for You! A&nbsp;Comprehensive Analysis of Package Hallucinations by Code Generating LLMs”, USENIX Security 2025, arXiv:2406.10279 (16 modeli, 576 tys. próbek)</div>
 
 <!--
 - termin: Seth Larson (PSF)
+- slop + typosquatting
+- modele z 2024 (GPT-4, CodeLlama, DeepSeek…)
 - agent sam robi install
 - halucynacja → atak na supply chain
 - nowsze modele: rzadziej, ale skala
@@ -802,10 +815,10 @@ style: |
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:470px"><div class="chips"><span class="chip"><img src="img/logos/claude.svg">Claude Mythos Preview</span><span class="chip"><img src="img/logos/firefoxbrowser.svg">Firefox</span></div><div class="n sm">10 000+</div><div class="l">podatności wysokiej lub krytycznej wagi znalezionych z&nbsp;ok.&nbsp;50 partnerami, w&nbsp;tym <b>271 załatanych w&nbsp;Firefoksie 150</b></div></div>
-<div class="stat" style="max-width:470px"><div class="chips"><span class="chip"><img src="img/logos/curl.svg">curl</span></div><div class="n o sm">&lt; 5%</div><div class="l">zgłoszeń do bug bounty curla okazało się prawdziwych w&nbsp;2025 (wcześniej ponad 15%). Program <b>zamknięto 31.01.2026</b></div></div>
+<div class="stat" style="max-width:480px"><div class="chips"><span class="chip"><img src="img/logos/claude.svg">Claude Mythos Preview</span><span class="chip"><img src="img/logos/firefoxbrowser.svg">Firefox</span></div><div class="n sm">10 000+</div><div class="l">podatności wysokiej lub krytycznej wagi znalezionych przez model razem z&nbsp;zespołami ok.&nbsp;50 partnerów (Project Glasswing), w&nbsp;tym <b>271 załatanych w&nbsp;Firefoksie 150</b></div></div>
+<div class="stat" style="max-width:480px"><div class="chips"><span class="chip"><img src="img/logos/curl.svg">curl</span></div><div class="n o sm">&lt; 5%</div><div class="l">zgłoszeń do bug bounty curla w&nbsp;2025 okazało się prawdziwymi błędami (wcześniej ponad 15%). Zalew niesprawdzonych raportów pisanych z&nbsp;AI: program <b>zamknięto 31.01.2026</b></div></div>
 </div>
-<div class="cap2" style="margin-top:30px">W&nbsp;kwietniu 2026 Anthropic wstrzymał publiczne udostępnienie tego modelu właśnie z&nbsp;powodu jego możliwości w&nbsp;cyberbezpieczeństwie</div>
+<div class="cap2" style="margin-top:30px">Różnica: po lewej każde znalezisko weryfikują eksperci, po prawej nikt. Mythos Preview nie został udostępniony publicznie (IV 2026) właśnie z&nbsp;powodu możliwości w&nbsp;cyberbezpieczeństwie; dostęp mają tylko partnerzy.</div>
 </div>
 
 <div class="src">Anthropic, „Project Glasswing: An initial update”, 22.05.2026; D. Stenberg, „The end of the curl bug-bounty”, daniel.haxx.se, 26.01.2026</div>
@@ -860,15 +873,17 @@ style: |
 
 <!-- _class: s5 -->
 
-# Najmocniej tracą <strong>najmłodsi</strong>: zmiana zatrudnienia osób w&nbsp;wieku 22–25 lat
+# Najmocniej tracą <strong>najmłodsi</strong>: zatrudnienie osób w&nbsp;wieku 22–25 lat od premiery ChatGPT
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">XI 2022 – VI 2026</span><span class="from"><img src="img/icons/database-g.svg">Stanford Digital Economy Lab, dane płacowe ADP</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">XI 2022 – VI 2026</span><span class="from"><img src="img/icons/database-g.svg">Stanford Digital Economy Lab, dane płacowe ADP (miliony pracowników w&nbsp;USA)</span></div>
 
 <div class="fig">
 
-![h:356](img/canaries.png)
+![h:300](img/canaries.png)
 
 </div>
+
+<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px">Zmiana liczby zatrudnionych 22–25-latków: 20% zawodów najmniej vs 20% najbardziej narażonych na automatyzację przez AI (m.in. programiści, obsługa klienta). Starsi pracownicy w&nbsp;tych samych zawodach nie tracą. Dane opisowe: nie dowodzą, że przyczyną jest AI.</div>
 
 <div class="src"><img class="sl wm" src="img/logos/stanford.png">Brynjolfsson, Chandar, Chen, Stanford Digital Economy Lab, aktualizacja 12.08.2026 (dane płacowe ADP, XI 2022 – VI 2026)</div>
 
@@ -926,14 +941,14 @@ style: |
 
 <!-- _class: s5 -->
 
-# Najszybciej rośnie to, co <strong>łatwo sprawdzić</strong>
+# AI najszybciej postępuje w&nbsp;zadaniach, które <strong>łatwo automatycznie sprawdzić</strong>
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:460px"><div class="ico"><img src="img/icons/zap-b.svg"></div><div class="n sm">1,65 mies.</div><div class="l">czas podwojenia horyzontu dla zadań <b>weryfikowalnych</b> (przedział ufności: 0,8–4 mies.)</div></div>
-<div class="stat" style="max-width:460px"><div class="ico o"><img src="img/icons/layers-o.svg"></div><div class="n o sm">3,6 mies.</div><div class="l">czas podwojenia dla <b>całego zestawu</b> zadań METR</div></div>
+<div class="stat" style="max-width:480px"><div class="ico"><img src="img/icons/zap-b.svg"></div><div class="n sm">1,65 mies.</div><div class="l">co tyle podwaja się horyzont dla zadań <b>weryfikowalnych</b>, czyli z&nbsp;automatyczną oceną wyniku, np. testami<br><span class="muted">(przedział ufności: 0,8–4 mies.)</span></div></div>
+<div class="stat" style="max-width:480px"><div class="ico o"><img src="img/icons/layers-o.svg"></div><div class="n o sm">3,6 mies.</div><div class="l">co tyle podwaja się horyzont dla <b>wszystkich</b> zadań METR (wykres z&nbsp;części 1)</div></div>
 </div>
-<div class="cap2" style="margin-top:30px">Zadania trudne do zweryfikowania METR mierzy coraz gorzej i&nbsp;nie umie jeszcze powiedzieć, czy rosną wolniej</div>
+<div class="cap2" style="margin-top:30px">Horyzont: długość zadania (w&nbsp;czasie pracy eksperta), które model kończy w&nbsp;połowie prób. Dla zadań bez automatycznej oceny METR ma za mało wiarygodnych pomiarów, by powiedzieć, czy postęp jest tam wolniejszy.</div>
 </div>
 
 <div class="src"><img class="sl" src="img/logos/metr.png">METR, „AI R&amp;D-relevant model capabilities are improving rapidly and are getting harder to measure”, 20.11.2026</div>
