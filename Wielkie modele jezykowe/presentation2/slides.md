@@ -3,8 +3,8 @@ marp: true
 theme: default
 paginate: true
 size: 16:9
-lang: pl
-title: Programista w erze modeli językowych
+lang: en
+title: The programmer in the age of language models
 style: |
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap');
   :root {
@@ -39,7 +39,7 @@ style: |
 
   /* source footer */
   .src { position: absolute; left: 80px; right: 140px; bottom: 22px; display: flex; align-items: center; gap: 8px; font-size: 11.5px; line-height: 1.3; color: var(--mute); }
-  .src::before { content: "ŹRÓDŁO"; flex: none; font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 700; letter-spacing: .1em; background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: 1px 5px; border-radius: 3px; }
+  .src::before { content: "SOURCE"; flex: none; font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 700; letter-spacing: .1em; background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: 1px 5px; border-radius: 3px; }
   .src img.sl { flex: none; height: 14px; width: auto; }
   .src img.sl.wm { height: 10px; }
 
@@ -135,7 +135,7 @@ style: |
   .card.ok { border-top: 6px solid var(--blue); } .card.ok h3 { color: var(--blue); }
   .card.no { border-top: 6px solid var(--orange); } .card.no h3 { color: var(--orange); }
   .quote { font-size: 38px; font-weight: 700; line-height: 1.3; letter-spacing: -0.015em; max-width: 1040px; }
-  .quote::before { content: "„"; color: var(--blue); }
+  .quote::before { content: "“"; color: var(--blue); }
   .quote::after { content: "”"; color: var(--blue); }
   .who { font-size: 20px; color: var(--mute); margin-top: 20px; }
 
@@ -178,19 +178,19 @@ style: |
 
 <div class="wrap"><div>
 
-<div class="meta">Wielkie modele językowe · grudzień 2026</div>
+<div class="meta">Large Language Models · December 2026</div>
 
-# Programista w&nbsp;erze modeli językowych: czy umiejętność <em>kodowania</em> jest jeszcze potrzebna?
+# The programmer in&nbsp;the age of language models: is <em>coding</em> still a&nbsp;necessary skill?
 
-<p>Praktyka stosowania LLM w&nbsp;pracy programistów: dane, badania, przypadki</p>
+<p>How developers use LLMs in&nbsp;practice: data, studies, case studies</p>
 
 </div><div class="logos"><span><img src="img/logos/openai.png"></span><span><img src="img/logos/claude.svg"></span><span><img src="img/logos/githubcopilot.svg"></span><span><img src="img/logos/googlegemini.svg"></span><span><img src="img/logos/cursor.svg"></span><span><img src="img/logos/jetbrains.svg"></span><span><img src="img/logos/google.svg"></span><span><img src="img/logos/javascript.svg"></span><span><img src="img/logos/stackoverflow.svg"></span></div></div>
 
 <!--
-- ok. 30 min, 5 części
-- pasek u góry = postęp
-- źródła w stopkach, lista na końcu
-- dane: stan na XII 2026
+- approx. 30 min, 5 parts
+- bar at the top = progress
+- sources in footers, full list at the end
+- data: as of Dec 2026
 -->
 
 ---
@@ -199,38 +199,38 @@ style: |
 
 <div class="dico"><img src="img/icons/history-w.svg"></div>
 
-# Krótka historia
+# A short history
 
-<p>Od autouzupełniania do agentów: najważniejsze kamienie milowe</p>
+<p>From autocomplete to agents: the key milestones</p>
 
 <!--
-- część 1: jak doszliśmy do agentów
+- part 1: how we got to agents
 -->
 
 ---
 
 <!-- _class: s1 -->
 
-# Od Transformera do agentów w&nbsp;9 lat
+# From the Transformer to agents in&nbsp;9 years
 
 <div class="tl" style="--n:8">
-<div><div class="y">2017</div><div class="d"></div><div class="ic"><img src="img/logos/google.svg"></div><div class="t">Transformer</div><div class="s">„Attention Is All You Need”</div></div>
-<div><div class="y">2020</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"></div><div class="t">GPT-3</div><div class="s">175 mld parametrów, uczenie z&nbsp;kilku przykładów</div></div>
-<div><div class="y">VI 2021</div><div class="d"></div><div class="ic"><img src="img/logos/githubcopilot.svg"></div><div class="t">GitHub Copilot</div><div class="s">pierwszy masowy asystent kodu (Codex)</div></div>
-<div class="hot"><div class="y">XI 2022</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"></div><div class="t">ChatGPT</div><div class="s">AI trafia do wszystkich</div></div>
-<div><div class="y">III 2023</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"></div><div class="t">GPT-4</div><div class="s">skok jakości w&nbsp;kodzie i&nbsp;rozumowaniu</div></div>
-<div><div class="y">2024</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"><img src="img/logos/claude.svg"></div><div class="t">Rozumowanie i&nbsp;agenci</div><div class="s">o1, Claude 3.5 Sonnet, Devin</div></div>
-<div class="hot"><div class="y">2025</div><div class="d"></div><div class="ic"><img src="img/logos/claude.svg"><img src="img/logos/openai.png"></div><div class="t">Agenci w&nbsp;terminalu</div><div class="s">Claude Code, Codex CLI, „vibe coding”</div></div>
-<div><div class="y">2026</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"><img src="img/logos/claude.svg"><img src="img/logos/googlegemini.svg"></div><div class="t">Agenci na godziny</div><div class="s">GPT-5.5, Claude Opus 5 / 5.5, Gemini 3.5</div></div>
+<div><div class="y">2017</div><div class="d"></div><div class="ic"><img src="img/logos/google.svg"></div><div class="t">Transformer</div><div class="s">“Attention Is All You Need”</div></div>
+<div><div class="y">2020</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"></div><div class="t">GPT-3</div><div class="s">175B parameters, few-shot learning</div></div>
+<div><div class="y">Jun 2021</div><div class="d"></div><div class="ic"><img src="img/logos/githubcopilot.svg"></div><div class="t">GitHub Copilot</div><div class="s">first mass-market coding assistant (Codex)</div></div>
+<div class="hot"><div class="y">Nov 2022</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"></div><div class="t">ChatGPT</div><div class="s">AI reaches everyone</div></div>
+<div><div class="y">Mar 2023</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"></div><div class="t">GPT-4</div><div class="s">a leap in&nbsp;code quality and&nbsp;reasoning</div></div>
+<div><div class="y">2024</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"><img src="img/logos/claude.svg"></div><div class="t">Reasoning and&nbsp;agents</div><div class="s">o1, Claude 3.5 Sonnet, Devin</div></div>
+<div class="hot"><div class="y">2025</div><div class="d"></div><div class="ic"><img src="img/logos/claude.svg"><img src="img/logos/openai.png"></div><div class="t">Agents in&nbsp;the terminal</div><div class="s">Claude Code, Codex CLI, “vibe coding”</div></div>
+<div><div class="y">2026</div><div class="d"></div><div class="ic"><img src="img/logos/openai.png"><img src="img/logos/claude.svg"><img src="img/logos/googlegemini.svg"></div><div class="t">Hours-long agents</div><div class="s">GPT-5.5, Claude Opus 5 / 5.5, Gemini 3.5</div></div>
 </div>
 
-<div class="src">Vaswani i&nbsp;in. (2017); Brown i&nbsp;in. (2020); GitHub Blog (29.06.2021); OpenAI (30.11.2022, 14.03.2023); Cognition (III 2024); Anthropic, OpenAI, Google – ogłoszenia premier 2025–2026</div>
+<div class="src">Vaswani et&nbsp;al. (2017); Brown et&nbsp;al. (2020); GitHub Blog (29 Jun 2021); OpenAI (30 Nov 2022, 14 Mar 2023); Cognition (Mar 2024); Anthropic, OpenAI, Google – release announcements 2025–2026</div>
 
 <!--
-- fokus: ostatnie 4 lata
-- 2021: podpowiadanie linijki
-- 2025+: agent robi całe zadanie
-- czyta repo, testuje, robi PR
+- focus: the last 4 years
+- 2021: suggesting a single line
+- 2025+: the agent does the whole task
+- reads the repo, tests, opens a PR
 -->
 
 ---
@@ -238,53 +238,53 @@ style: |
 <!-- _class: s1 -->
 
 <div class="center" style="align-items:flex-start; text-align:left">
-<div class="quote" style="font-size:42px">Jest nowy rodzaj programowania, który nazywam <span style="color:var(--orange)">vibe coding</span>: całkowicie poddajesz się klimatowi […] i&nbsp;zapominasz, że kod w&nbsp;ogóle istnieje.</div>
-<div class="who">Andrej Karpathy, wpis na X, 2 lutego 2025. W&nbsp;listopadzie 2025 „vibe coding” zostało słowem roku słownika Collinsa.</div>
+<div class="quote" style="font-size:42px">There's a new kind of coding I&nbsp;call <span style="color:var(--orange)">“vibe coding”</span>, where you fully give in to the vibes […] and&nbsp;forget that the code even exists.</div>
+<div class="who">Andrej Karpathy, post on X, 2 February 2025. In&nbsp;November 2025, “vibe coding” became Collins Dictionary’s Word of the Year.</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/x.svg">A. Karpathy, X (2.02.2025), tłum. własne; Collins Dictionary, Word of the Year 2025 (XI 2025)</div>
+<div class="src"><img class="sl" src="img/logos/x.svg">A. Karpathy, X (2 Feb 2025); Collins Dictionary, Word of the Year 2025 (Nov 2025)</div>
 
 <!--
-- Karpathy: współtwórca OpenAI
-- sam: „do projektów na weekend”
-- nie do produkcji
-- wrócimy do tego w części 4
+- Karpathy: OpenAI co-founder
+- himself: “for throwaway weekend projects”
+- not for production
+- we’ll come back to this in part 4
 -->
 
 ---
 
 <!-- _class: s1 -->
 
-# AI rozwiązuje prawdziwe zgłoszenia z&nbsp;GitHuba: z <em>33%</em> do <strong>97%</strong> w&nbsp;dwa lata
+# AI solves real GitHub issues: from <em>33%</em> to <strong>97%</strong> in&nbsp;two years
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">VIII 2024 – IX 2026</span><span class="from"><img src="img/icons/database-g.svg">Vals.ai, OpenAI, Anthropic</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">Aug 2024 – Sep 2026</span><span class="from"><img src="img/icons/database-g.svg">Vals.ai, OpenAI, Anthropic</span></div>
 
 <div class="colchart">
-<div class="cc"><div class="area"><div class="bar" style="height:33.2%;background:#E3DCF0"><div class="val">33,2%</div><span><img src="img/logos/openai.png"></span></div></div><div class="nm">GPT-4o</div><div class="dt">VIII 2024</div></div>
-<div class="cc"><div class="area"><div class="bar" style="height:49.0%;background:#CFC3E8"><div class="val">49,0%</div><span><img src="img/logos/claude.svg"></span></div></div><div class="nm">Claude 3.5 Sonnet</div><div class="dt">X 2024</div></div>
-<div class="cc"><div class="area"><div class="bar" style="height:62.3%;background:#B6A5DB"><div class="val">62,3%</div><span><img src="img/logos/claude.svg"></span></div></div><div class="nm">Claude 3.7 Sonnet</div><div class="dt">II 2025</div></div>
-<div class="cc"><div class="area"><div class="bar" style="height:80.9%;background:#8D74C4"><div class="val">80,9%</div><span><img src="img/logos/claude.svg"></span></div></div><div class="nm">Claude Opus 4.5</div><div class="dt">XI 2025</div></div>
-<div class="cc top"><div class="area"><div class="bar" style="height:97.0%;background:var(--blue)"><div class="val">97,0%</div><span><img src="img/logos/claude.svg"></span></div></div><div class="nm">Claude Opus 5</div><div class="dt">IX 2026</div></div>
+<div class="cc"><div class="area"><div class="bar" style="height:33.2%;background:#E3DCF0"><div class="val">33.2%</div><span><img src="img/logos/openai.png"></span></div></div><div class="nm">GPT-4o</div><div class="dt">Aug 2024</div></div>
+<div class="cc"><div class="area"><div class="bar" style="height:49.0%;background:#CFC3E8"><div class="val">49.0%</div><span><img src="img/logos/claude.svg"></span></div></div><div class="nm">Claude 3.5 Sonnet</div><div class="dt">Oct 2024</div></div>
+<div class="cc"><div class="area"><div class="bar" style="height:62.3%;background:#B6A5DB"><div class="val">62.3%</div><span><img src="img/logos/claude.svg"></span></div></div><div class="nm">Claude 3.7 Sonnet</div><div class="dt">Feb 2025</div></div>
+<div class="cc"><div class="area"><div class="bar" style="height:80.9%;background:#8D74C4"><div class="val">80.9%</div><span><img src="img/logos/claude.svg"></span></div></div><div class="nm">Claude Opus 4.5</div><div class="dt">Nov 2025</div></div>
+<div class="cc top"><div class="area"><div class="bar" style="height:97.0%;background:var(--blue)"><div class="val">97.0%</div><span><img src="img/logos/claude.svg"></span></div></div><div class="nm">Claude Opus 5</div><div class="dt">Sep 2026</div></div>
 </div>
 
-<div class="src">OpenAI (VIII 2024, SWE-bench Verified); Anthropic – karty modeli (2024–2025); Vals.ai SWE-bench leaderboard (IX 2026). 23.02.2026 OpenAI przestało raportować ten benchmark (zanieczyszczenie danych treningowych).</div>
+<div class="src">OpenAI (Aug 2024, SWE-bench Verified); Anthropic – model cards (2024–2025); Vals.ai SWE-bench leaderboard (Sep 2026). On 23 Feb 2026 OpenAI stopped reporting this benchmark (training-data contamination).</div>
 
 <!--
-- SWE-bench Verified: 500 zadań
-- prawdziwe issues z repo Pythona
-- sukces = przechodzą testy
-- dziś benchmark nasycony
-- OpenAI: dane w zbiorach treningowych
-- następcy: SWE-bench Pro, METR
+- SWE-bench Verified: 500 tasks
+- real issues from Python repos
+- success = tests pass
+- the benchmark is now saturated
+- OpenAI: data leaked into training sets
+- successors: SWE-bench Pro, METR
 -->
 
 ---
 
 <!-- _class: s1 -->
 
-# Długość zadań, które AI kończy z&nbsp;50% skutecznością, <strong>podwaja się co ~3,6 miesiąca</strong>
+# The length of tasks AI completes with&nbsp;50% success <strong>doubles every ~3.6 months</strong>
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">III 2023 – IX 2026</span><span class="from"><img src="img/icons/database-g.svg">METR, pomiary horyzontu czasowego, stan na XI 2026</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">Mar 2023 – Sep 2026</span><span class="from"><img src="img/icons/database-g.svg">METR, time-horizon measurements, as of Nov 2026</span></div>
 
 <div class="fig">
 
@@ -292,39 +292,39 @@ style: |
 
 </div>
 
-<div class="src"><img class="sl" src="img/logos/metr.png">METR, „Measuring AI Ability to Complete Long Tasks” (III 2025); METR, „Q4 2026 capability update” (20.11.2026). Od 2026 nowy zestaw zadań (TH2); Claude Opus 5.5: 39&nbsp;h, 95% CI 12–1253&nbsp;h.</div>
+<div class="src"><img class="sl" src="img/logos/metr.png">METR, “Measuring AI Ability to Complete Long Tasks” (Mar 2025); METR, “Q4 2026 capability update” (20 Nov 2026). New task suite (TH2) since 2026; Claude Opus 5.5: 39&nbsp;h, 95% CI 12–1253&nbsp;h.</div>
 
 <!--
-- horyzont = czas zadania dla eksperta
-- przy 50% skuteczności modelu
-- III 2025: ok. 1 h
-- XI 2026: ok. 40 h
-- ogromny przedział ufności
-- skala logarytmiczna!
+- horizon = how long the task takes an expert
+- at 50% model success rate
+- Mar 2025: about 1 h
+- Nov 2026: about 40 h
+- huge confidence interval
+- log scale!
 -->
 
 ---
 
 <!-- _class: s1 -->
 
-# Finały ICPC 2025: AI <em>wygrywa</em> z&nbsp;najlepszymi drużynami studenckimi
+# ICPC World Finals 2025: AI <em>beats</em> the&nbsp;best student teams
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:460px"><div class="chips"><span class="chip"><img src="img/logos/openai.png">OpenAI</span></div><div class="n">12 / 12</div><div class="l">zadań rozwiązanych. Żadna drużyna ludzka nie rozwiązała wszystkich</div></div>
-<div class="stat" style="max-width:460px"><div class="chips"><span class="chip"><img src="img/logos/googlegemini.svg">Gemini 2.5 Deep Think</span></div><div class="n o">zadanie C</div><div class="l">rozwiązane przez Gemini, a&nbsp;przez <b>żadną</b> z&nbsp;drużyn uniwersyteckich</div></div>
+<div class="stat" style="max-width:460px"><div class="chips"><span class="chip"><img src="img/logos/openai.png">OpenAI</span></div><div class="n">12 / 12</div><div class="l">problems solved. No human team solved all of them</div></div>
+<div class="stat" style="max-width:460px"><div class="chips"><span class="chip"><img src="img/logos/googlegemini.svg">Gemini 2.5 Deep Think</span></div><div class="n o">problem C</div><div class="l">solved by Gemini and&nbsp;by <b>none</b> of&nbsp;the university teams</div></div>
 </div>
-<div class="cap2" style="margin-top:36px">Haczyk: to zamknięte zadania z&nbsp;jednoznaczną oceną. Praca w&nbsp;wieloletnim repozytorium wygląda zupełnie inaczej.</div>
+<div class="cap2" style="margin-top:36px">The catch: these are closed problems with&nbsp;unambiguous grading. Working in&nbsp;a&nbsp;years-old repository looks completely different.</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/google.svg">Google DeepMind, „Gemini achieves gold-medal level at the ICPC World Finals”, 17.09.2025; OpenAI, komunikat z&nbsp;17.09.2025 (Baku)</div>
+<div class="src"><img class="sl" src="img/logos/google.svg">Google DeepMind, “Gemini achieves gold-medal level at the ICPC World Finals”, 17 Sep 2025; OpenAI, announcement of&nbsp;17 Sep 2025 (Baku)</div>
 
 <!--
-- Baku, IX 2025, 5 godzin
-- modele poza oficjalną klasyfikacją
-- algorytmika praktycznie „rozwiązana”
-- ale: jasne zadanie, jasna ocena
-- repozytoria to inna gra (część 4)
+- Baku, Sep 2025, 5 hours
+- models outside the official ranking
+- competitive programming practically “solved”
+- but: clear task, clear grading
+- repositories are a different game (part 4)
 -->
 
 ---
@@ -333,12 +333,12 @@ style: |
 
 <div class="dico"><img src="img/icons/building-2-w.svg"></div>
 
-# AI w&nbsp;przemyśle i&nbsp;biznesie
+# AI in&nbsp;industry and&nbsp;business
 
-<p>Od pierwszych eksperymentów do „75% nowego kodu”</p>
+<p>From first experiments to “75% of new code”</p>
 
 <!--
-- część 2: firmy i pieniądze
+- part 2: companies and money
 -->
 
 ---
@@ -347,20 +347,20 @@ style: |
 
 <div class="center">
 <div class="chips"><span class="chip"><img src="img/logos/amazon.png" class="wm">Q Developer</span><span class="chip"><img src="img/logos/openjdk.svg">Java</span></div>
-<div class="big">4 500</div>
-<div class="cap">lat pracy programistów zaoszczędził według Amazona agent Q&nbsp;Developer przy przenoszeniu wewnętrznych aplikacji na Javę&nbsp;17</div>
-<div class="cap2">Ponad połowa produkcyjnych systemów Javy w&nbsp;Amazonie zaktualizowana w&nbsp;niecałe 6&nbsp;miesięcy. Jedna aplikacja: średnio z&nbsp;50 dni pracy do kilku godzin. 79% zmian wygenerowanych przez AI wdrożono bez poprawek.</div>
+<div class="big">4,500</div>
+<div class="cap">developer-years saved, according to Amazon, by the Q&nbsp;Developer agent when moving internal applications to Java&nbsp;17</div>
+<div class="cap2">Over half of Amazon’s production Java systems upgraded in&nbsp;under 6&nbsp;months. A single application: from 50 days of work on average to a few hours. 79% of AI-generated changes shipped without edits.</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/linkedin.png">Andy Jassy (CEO Amazon), wpis na LinkedIn, sierpień 2024. Szacunek samego Amazona, który sprzedaje to narzędzie; brak niezależnej weryfikacji.</div>
+<div class="src"><img class="sl" src="img/logos/linkedin.png">Andy Jassy (Amazon CEO), LinkedIn post, August 2024. An estimate by Amazon itself, which sells the tool; not independently verified.</div>
 
 <!--
-- migracja do Javy 17
-- 4 500 lat = szacunek, nie pomiar
-- nudna, powtarzalna praca
-- łatwa weryfikacja: kompiluje się, testy
-- 79% zmian bez poprawek: reszta przez ludzi
-- idealne zadanie dla AI
+- migration to Java 17
+- 4,500 years = estimate, not a measurement
+- boring, repetitive work
+- easy to verify: it compiles, tests pass
+- 79% of changes without edits: humans did the rest
+- the ideal task for AI
 -->
 
 ---
@@ -370,73 +370,73 @@ style: |
 <div class="center">
 <div class="chips"><span class="chip"><img src="img/logos/airbnb.svg">Airbnb</span><span class="chip"><img src="img/logos/testinglibrary.svg">React Testing Library</span></div>
 <div class="stats">
-<div class="stat"><div class="n g">1,5 roku</div><div class="l">szacowany czas ręcznej migracji</div></div>
+<div class="stat"><div class="n g">1.5 years</div><div class="l">estimated time for a manual migration</div></div>
 <div class="arrow">→</div>
-<div class="stat"><div class="n">6 tygodni</div><div class="l">faktyczny czas z&nbsp;pipeline’em opartym na LLM</div></div>
+<div class="stat"><div class="n">6 weeks</div><div class="l">actual time with&nbsp;an LLM-based pipeline</div></div>
 </div>
-<div class="cap2" style="margin-top:40px">Migracja ok.&nbsp;3,5 tys. plików testów ze starej biblioteki Enzyme</div>
+<div class="cap2" style="margin-top:40px">Migration of about&nbsp;3,500 test files from the old Enzyme library</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/airbnb.svg">Airbnb Tech Blog, „Accelerating Large-Scale Test Migration with LLMs”, marzec 2025</div>
+<div class="src"><img class="sl" src="img/logos/airbnb.svg">Airbnb Tech Blog, “Accelerating Large-Scale Test Migration with LLMs”, March 2025</div>
 
 <!--
 - Enzyme → React Testing Library
-- nie jeden prompt, tylko pipeline
-- walidacja, ponawianie, kontekst
-- końcówkę dokończyli ludzie
+- not one prompt, but a pipeline
+- validation, retries, context
+- humans finished the tail end
 -->
 
 ---
 
 <!-- _class: s2 -->
 
-# Udział kodu z&nbsp;AI w&nbsp;Google <em>potroił się</em> w&nbsp;półtora roku
+# The share of AI-written code at&nbsp;Google <em>tripled</em> in&nbsp;18 months
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">X 2024 – IV 2026</span><span class="from"><img src="img/icons/database-g.svg">wypowiedzi zarządów Google i&nbsp;Microsoft</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">Oct 2024 – Apr 2026</span><span class="from"><img src="img/icons/database-g.svg">statements by Google and&nbsp;Microsoft executives</span></div>
 
 <div class="hbar" style="grid-template-columns: 30px 200px 1fr 100px; gap: 14px 16px; margin-top: 30px">
 <img src="img/logos/google.svg"><span class="nm">Google</span><span></span><span></span>
-<span></span><span class="sub">X 2024</span><div class="b"><i class="lt" style="width:31.2%"></i></div><span class="v">25%</span>
-<span></span><span class="sub">jesień 2025</span><div class="b"><i class="lt" style="width:62.5%"></i></div><span class="v">~50%</span>
-<span></span><span class="sub">IV 2026</span><div class="b"><i style="width:93.8%"></i></div><span class="v">75%</span>
+<span></span><span class="sub">Oct 2024</span><div class="b"><i class="lt" style="width:31.2%"></i></div><span class="v">25%</span>
+<span></span><span class="sub">fall 2025</span><div class="b"><i class="lt" style="width:62.5%"></i></div><span class="v">~50%</span>
+<span></span><span class="sub">Apr 2026</span><div class="b"><i style="width:93.8%"></i></div><span class="v">75%</span>
 <div class="gap"></div>
 <img src="img/logos/microsoft_icon.png"><span class="nm">Microsoft</span><span></span><span></span>
-<span></span><span class="sub">IV 2025</span><div class="b"><i class="rng" style="width:37.5%"></i></div><span class="v">20–30%</span>
+<span></span><span class="sub">Apr 2025</span><div class="b"><i class="rng" style="width:37.5%"></i></div><span class="v">20–30%</span>
 </div>
 
-<div class="cap2" style="margin-top:26px">Nowy kod wygenerowany przez AI i&nbsp;zaakceptowany przez inżynierów. Wartość z&nbsp;jesieni 2025 Google podał jako „około połowy”.</div>
+<div class="cap2" style="margin-top:26px">New code generated by AI and&nbsp;accepted by engineers. Google gave the fall 2025 value as “about half”.</div>
 
-<div class="src"><img class="sl" src="img/logos/google.svg">S. Pichai: Alphabet Q3 2024 earnings call (29.10.2024); Google Cloud Next, IV 2026 (za: Semafor, 24.04.2026). S. Nadella: LlamaCon, 29.04.2025</div>
+<div class="src"><img class="sl" src="img/logos/google.svg">S. Pichai: Alphabet Q3 2024 earnings call (29 Oct 2024); Google Cloud Next, Apr 2026 (via Semafor, 24 Apr 2026). S. Nadella: LlamaCon, 29 Apr 2025</div>
 
 <!--
 - 25% → ~50% → 75%
-- definicja: zaakceptowane przez inżyniera
-- nie „AI napisało system”
-- review dalej po stronie ludzi
-- Microsoft: tylko przedział 20–30%
+- definition: accepted by an engineer
+- not “AI wrote the system”
+- review still done by humans
+- Microsoft: only a 20–30% range
 -->
 
 ---
 
 <!-- _class: s2 -->
 
-# Narzędzia AI dla programistów to dziś <em>miliardowy</em> biznes
+# AI developer tools are now a <em>billion-dollar</em> business
 
 <div class="center">
 <div class="stats">
-<div class="stat"><div class="chips"><span class="chip"><img src="img/logos/claude.svg">Claude Code</span></div><div class="n sm">&gt; 2,5 mld $</div><div class="l">roczny przychód (run-rate), II 2026</div></div>
-<div class="stat"><div class="chips"><span class="chip"><img src="img/logos/cursor.svg">Cursor</span></div><div class="n sm">&gt; 1 mld $</div><div class="l">roczny przychód, XI 2025</div></div>
+<div class="stat"><div class="chips"><span class="chip"><img src="img/logos/claude.svg">Claude Code</span></div><div class="n sm">&gt; $2.5B</div><div class="l">annual revenue (run-rate), Feb 2026</div></div>
+<div class="stat"><div class="chips"><span class="chip"><img src="img/logos/cursor.svg">Cursor</span></div><div class="n sm">&gt; $1B</div><div class="l">annual revenue, Nov 2025</div></div>
 </div>
-<div class="cap2" style="margin-top:40px">Cursor powstał w&nbsp;2023, Claude Code w&nbsp;2025 roku</div>
+<div class="cap2" style="margin-top:40px">Cursor launched in&nbsp;2023, Claude Code in&nbsp;2025</div>
 </div>
 
-<div class="src">Anthropic, ogłoszenie rundy finansowania (II 2026); Cursor (Anysphere), ogłoszenie rundy Series D (XI 2025)</div>
+<div class="src">Anthropic, funding round announcement (Feb 2026); Cursor (Anysphere), Series D announcement (Nov 2025)</div>
 
 <!--
-- run-rate = roczna projekcja
-- nie przychód księgowy
-- Claude Code: x2 od I 2026
-- oba produkty mają 1–3 lata
+- run-rate = annualized projection
+- not booked revenue
+- Claude Code: 2x since Jan 2026
+- both products are 1–3 years old
 -->
 
 ---
@@ -445,21 +445,21 @@ style: |
 
 <div class="dico"><img src="img/icons/square-terminal-w.svg"></div>
 
-# Jak programiści używają AI w&nbsp;2026?
+# How do developers use AI in&nbsp;2026?
 
-<p>Stack Overflow Developer Survey i&nbsp;inne badania</p>
+<p>Stack Overflow Developer Survey and&nbsp;other studies</p>
 
 <!--
-- część 3: codzienna praktyka
+- part 3: everyday practice
 -->
 
 ---
 
 <!-- _class: s3 -->
 
-# Używamy coraz częściej, ale <strong>lubimy mniej</strong> niż w&nbsp;2023
+# We use it more and more, but <strong>like it less</strong> than in&nbsp;2023
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2023 – 2026</span><span class="from"><img src="img/icons/database-g.svg">Stack Overflow Developer Survey, coroczne ankiety</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2023 – 2026</span><span class="from"><img src="img/icons/database-g.svg">Stack Overflow Developer Survey, annual</span></div>
 
 <div class="fig">
 
@@ -467,13 +467,13 @@ style: |
 
 </div>
 
-<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2023, 2024, 2025, 2026 (survey.stackoverflow.co). Użycie: 2023–2025 „używa lub planuje”, 2026 „używa” (zmienione pytanie, porównuj ostrożnie).</div>
+<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2023, 2024, 2025, 2026 (survey.stackoverflow.co). Usage: 2023–2025 “using or planning to use”, 2026 “using” (question changed, compare with care).</div>
 
 <!--
-- entuzjazm: 77% → 60% → 62%
-- użycie rośnie mimo to
-- codzienni użytkownicy: 71% na plus
-- 2026: zmienione pytanie
+- favorability: 77% → 60% → 62%
+- usage keeps growing anyway
+- daily users: 71% favorable
+- 2026: question changed
 -->
 
 ---
@@ -482,51 +482,51 @@ style: |
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:460px"><div class="ico"><img src="img/icons/calendar-check-b.svg"></div><div class="n">73%</div><div class="l">ankietowanych używa asystentów i&nbsp;agentów kodu <b>codziennie</b></div></div>
-<div class="stat" style="max-width:460px"><div class="ico o"><img src="img/icons/clock-o.svg"></div><div class="n o">31%</div><div class="l">z&nbsp;nich spędza z&nbsp;AI <b>4 godziny lub więcej</b> dziennie</div></div>
+<div class="stat" style="max-width:460px"><div class="ico"><img src="img/icons/calendar-check-b.svg"></div><div class="n">73%</div><div class="l">of respondents use coding assistants and&nbsp;agents <b>daily</b></div></div>
+<div class="stat" style="max-width:460px"><div class="ico o"><img src="img/icons/clock-o.svg"></div><div class="n o">31%</div><div class="l">of&nbsp;them spend <b>4 hours or more</b> a&nbsp;day with&nbsp;AI</div></div>
 </div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2026 – sekcja AI (survey.stackoverflow.co/2026/ai); blog Stack Overflow, 6.10.2026</div>
+<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2026 – AI section (survey.stackoverflow.co/2026/ai); Stack Overflow blog, 6 Oct 2026</div>
 
 <!--
-- AI = codzienne narzędzie
-- dla wielu: pół dnia pracy
+- AI = an everyday tool
+- for many: half the working day
 -->
 
 ---
 
 <!-- _class: s3 -->
 
-# Claude Code wyprzedził GitHub Copilota, pioniera z&nbsp;2021 roku
+# Claude Code has overtaken GitHub Copilot, the&nbsp;2021 pioneer
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2026</span><span class="from"><img src="img/icons/database-g.svg">Stack Overflow Developer Survey 2026, n = 12 255</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2026</span><span class="from"><img src="img/icons/database-g.svg">Stack Overflow Developer Survey 2026, n = 12,255</span></div>
 
 <div class="hbar">
-<img src="img/logos/claude.svg"><span class="nm">Claude Code</span><div class="b"><i style="width:93.6%"></i></div><span class="v">65,5%</span>
-<img src="img/logos/githubcopilot.svg"><span class="nm">GitHub Copilot</span><div class="b"><i class="lt" style="width:83.9%"></i></div><span class="v">58,7%</span>
-<img src="img/logos/openai.png"><span class="nm">OpenAI Codex</span><div class="b"><i class="lt" style="width:42.1%"></i></div><span class="v">29,5%</span>
-<img src="img/logos/cursor.svg"><span class="nm">Cursor</span><div class="b"><i class="lt" style="width:36.4%"></i></div><span class="v">25,5%</span>
-<img src="img/logos/google.svg"><span class="nm">Google Antigravity</span><div class="b"><i class="lt" style="width:22.9%"></i></div><span class="v">16,0%</span>
-<img src="img/logos/googlegemini.svg"><span class="nm">Gemini Code Assist</span><div class="b"><i class="lt" style="width:20.9%"></i></div><span class="v">14,6%</span>
-<img src="img/logos/jetbrains.svg"><span class="nm">JetBrains AI</span><div class="b"><i class="lt" style="width:18.3%"></i></div><span class="v">12,8%</span>
+<img src="img/logos/claude.svg"><span class="nm">Claude Code</span><div class="b"><i style="width:93.6%"></i></div><span class="v">65.5%</span>
+<img src="img/logos/githubcopilot.svg"><span class="nm">GitHub Copilot</span><div class="b"><i class="lt" style="width:83.9%"></i></div><span class="v">58.7%</span>
+<img src="img/logos/openai.png"><span class="nm">OpenAI Codex</span><div class="b"><i class="lt" style="width:42.1%"></i></div><span class="v">29.5%</span>
+<img src="img/logos/cursor.svg"><span class="nm">Cursor</span><div class="b"><i class="lt" style="width:36.4%"></i></div><span class="v">25.5%</span>
+<img src="img/logos/google.svg"><span class="nm">Google Antigravity</span><div class="b"><i class="lt" style="width:22.9%"></i></div><span class="v">16.0%</span>
+<img src="img/logos/googlegemini.svg"><span class="nm">Gemini Code Assist</span><div class="b"><i class="lt" style="width:20.9%"></i></div><span class="v">14.6%</span>
+<img src="img/logos/jetbrains.svg"><span class="nm">JetBrains AI</span><div class="b"><i class="lt" style="width:18.3%"></i></div><span class="v">12.8%</span>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2026, pytanie o&nbsp;agentów i&nbsp;asystentów używanych w&nbsp;ostatnim roku (n = 12 255)</div>
+<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2026, question on agents and&nbsp;assistants used in&nbsp;the past year (n = 12,255)</div>
 
 <!--
-- Copilot długo synonimem AI
-- teraz lider: agent w terminalu
-- suma >100%: kilka narzędzi naraz
+- Copilot long synonymous with AI
+- new leader: an agent in the terminal
+- sums to >100%: several tools at once
 -->
 
 ---
 
 <!-- _class: s3 -->
 
-# AI pisze i&nbsp;poprawia kod, ale <strong>produkcji nie dotyka</strong>
+# AI writes and&nbsp;fixes code, but <strong>stays away from production</strong>
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2026</span><span class="from"><img src="img/icons/database-g.svg">Stack Overflow Developer Survey 2026, n = 12 547</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2026</span><span class="from"><img src="img/icons/database-g.svg">Stack Overflow Developer Survey 2026, n = 12,547</span></div>
 
 <div class="fig">
 
@@ -534,13 +534,13 @@ style: |
 
 </div>
 
-<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2026, „Which parts of your workflow are you currently integrating into AI or using AI agents to accomplish?”</div>
+<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2026, “Which parts of your workflow are you currently integrating into AI or using AI agents to accomplish?”</div>
 
 <!--
-- kod, debug, testy: ~60–70%
-- produkcja: tylko 20%
-- 36% nie chce AI na produkcji
-- im bliżej ryzyka, tym mniej AI
+- code, debugging, tests: ~60–70%
+- production: only 20%
+- 36% don’t want AI in production
+- the closer to risk, the less AI
 -->
 
 ---
@@ -549,47 +549,47 @@ style: |
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:480px"><div class="ico"><img src="img/icons/scan-search-b.svg"></div><div class="n">48%</div><div class="l">ufa wynikom AI <b>tylko wtedy, gdy może je łatwo sprawdzić</b></div></div>
-<div class="stat" style="max-width:480px"><div class="ico o"><img src="img/icons/gavel-o.svg"></div><div class="n o">6,6%</div><div class="l">ufa AI także przy <b>ważnych decyzjach</b></div></div>
+<div class="stat" style="max-width:480px"><div class="ico"><img src="img/icons/scan-search-b.svg"></div><div class="n">48%</div><div class="l">trust AI output <b>only when they can easily check it</b></div></div>
+<div class="stat" style="max-width:480px"><div class="ico o"><img src="img/icons/gavel-o.svg"></div><div class="n o">6.6%</div><div class="l">trust AI even for <b>high-stakes decisions</b></div></div>
 </div>
-<div class="cap2" style="margin-top:40px">Im lepiej umiesz zweryfikować kod, tym więcej z&nbsp;AI wyciągniesz</div>
+<div class="cap2" style="margin-top:40px">The better you can verify code, the more you get out of&nbsp;AI</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2026, „How much do you trust the output from AI tools or AI agents as part of your workflow?”</div>
+<div class="src"><img class="sl" src="img/logos/stackoverflow.svg">Stack Overflow Developer Survey 2026, “How much do you trust the output from AI tools or AI agents as part of your workflow?”</div>
 
 <!--
-- zaufanie warunkowe
-- klucz: łatwa weryfikacja
-- 6,6%: ważne decyzje
-- umiejętność oceny kodu = wartość
+- conditional trust
+- key: easy verification
+- 6.6%: high-stakes decisions
+- ability to judge code = value
 -->
 
 ---
 
 <!-- _class: s3 -->
 
-# Więcej kodu, ten sam wynik firmy: wąskim gardłem staje się <strong>code review</strong>
+# More code, same company results: <strong>code review</strong> becomes the bottleneck
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">do VI 2025</span><span class="from"><img src="img/icons/database-g.svg">Faros AI, telemetria 10 000+ programistów</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">through Jun 2025</span><span class="from"><img src="img/icons/database-g.svg">Faros AI, telemetry from 10,000+ developers</span></div>
 
 <div class="hbar" style="grid-template-columns: 30px 300px 1fr 100px; margin-top: 30px">
-<img src="img/icons/files-b.svg"><span class="nm">ukończone zadania</span><div class="b"><i style="width:13.6%"></i></div><span class="v">+21%</span>
-<img src="img/icons/git-pull-request-b.svg"><span class="nm">scalone pull requesty</span><div class="b"><i style="width:63.6%"></i></div><span class="v">+98%</span>
-<img src="img/icons/files-o.svg"><span class="nm">średni rozmiar PR</span><div class="b"><i style="width:100%; background:var(--orange)"></i></div><span class="v">+154%</span>
-<img src="img/icons/hourglass-o.svg"><span class="nm">czas review</span><div class="b"><i style="width:59.1%; background:var(--orange)"></i></div><span class="v">+91%</span>
-<img src="img/icons/bug-o.svg"><span class="nm">błędy na programistę</span><div class="b"><i style="width:5.8%; background:var(--orange)"></i></div><span class="v">+9%</span>
+<img src="img/icons/files-b.svg"><span class="nm">tasks completed</span><div class="b"><i style="width:13.6%"></i></div><span class="v">+21%</span>
+<img src="img/icons/git-pull-request-b.svg"><span class="nm">pull requests merged</span><div class="b"><i style="width:63.6%"></i></div><span class="v">+98%</span>
+<img src="img/icons/files-o.svg"><span class="nm">average PR size</span><div class="b"><i style="width:100%; background:var(--orange)"></i></div><span class="v">+154%</span>
+<img src="img/icons/hourglass-o.svg"><span class="nm">review time</span><div class="b"><i style="width:59.1%; background:var(--orange)"></i></div><span class="v">+91%</span>
+<img src="img/icons/bug-o.svg"><span class="nm">bugs per developer</span><div class="b"><i style="width:5.8%; background:var(--orange)"></i></div><span class="v">+9%</span>
 </div>
 
-<div class="cap2" style="margin-top:26px">Zespoły z&nbsp;wysoką adopcją AI vs niską. Na poziomie całej firmy: <b>brak istotnej korelacji</b> między adopcją AI a&nbsp;poprawą wyników.</div>
+<div class="cap2" style="margin-top:26px">High-AI-adoption teams vs low-adoption teams. At the company level: <b>no significant correlation</b> between AI adoption and&nbsp;improved outcomes.</div>
 
-<div class="src">Faros AI, „The AI Productivity Paradox Report 2025”, 23.07.2025 (telemetria 10 000+ programistów, 1 255 zespołów). Raport dostawcy narzędzi analitycznych.</div>
+<div class="src">Faros AI, “The AI Productivity Paradox Report 2025”, 23 Jul 2025 (telemetry from 10,000+ developers, 1,255 teams). Report by an analytics-tool vendor.</div>
 
 <!--
-- high vs low adopcja AI
-- więcej i większe PR
-- review prawie 2x dłużej
-- firma: brak efektu
-- prawo Amdahla: pisanie ≠ cały proces
+- high vs low AI adoption
+- more and bigger PRs
+- review takes almost 2x longer
+- company: no effect
+- Amdahl’s law: writing ≠ the whole process
 -->
 
 ---
@@ -598,95 +598,95 @@ style: |
 
 <div class="dico"><img src="img/icons/scale-w.svg"></div>
 
-# Do czego AI się sprawdza, a&nbsp;do czego nie?
+# Where does AI work, and&nbsp;where doesn’t it?
 
-<p>Badania kontrolowane, raporty i&nbsp;wpadki</p>
+<p>Controlled studies, reports and&nbsp;failures</p>
 
 <!--
-- część 4: twarde dane i wpadki
+- part 4: hard data and failures
 -->
 
 ---
 
 <!-- _class: s4 -->
 
-# Doświadczeni programiści z&nbsp;AI byli <strong>wolniejsi</strong> i&nbsp;tego nie zauważyli
+# Experienced developers using AI were <strong>slower</strong> and&nbsp;didn’t notice
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">II – VI 2025</span><span class="from"><img src="img/icons/database-g.svg"><span class="t">METR, randomizowane badanie 16 programistów · narzędzia: Cursor Pro, Claude 3.5 / 3.7 Sonnet</span></span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">Feb – Jun 2025</span><span class="from"><img src="img/icons/database-g.svg"><span class="t">METR, randomized trial with 16 developers · tools: Cursor Pro, Claude 3.5 / 3.7 Sonnet</span></span></div>
 
 <div class="dvg">
-<div class="hd"><span></span><span class="l">← wolniej</span><span class="r">szybciej →</span></div>
-<div class="rw"><span class="lab">Oczekiwali<small>przed badaniem</small></span><div class="neg"></div><div class="pos"><i style="width:80%"></i><b>+24%</b></div></div>
-<div class="rw"><span class="lab">Byli przekonani<small>po badaniu</small></span><div class="neg"></div><div class="pos"><i style="width:66.7%"></i><b>+20%</b></div></div>
-<div class="rw hot"><span class="lab">Zmierzono<small>czas wykonania zadań</small></span><div class="neg"><b>−19%</b><i style="width:63.3%"></i></div><div class="pos"></div></div>
+<div class="hd"><span></span><span class="l">← slower</span><span class="r">faster →</span></div>
+<div class="rw"><span class="lab">Expected<small>before the study</small></span><div class="neg"></div><div class="pos"><i style="width:80%"></i><b>+24%</b></div></div>
+<div class="rw"><span class="lab">Believed<small>after the study</small></span><div class="neg"></div><div class="pos"><i style="width:66.7%"></i><b>+20%</b></div></div>
+<div class="rw hot"><span class="lab">Measured<small>task completion time</small></span><div class="neg"><b>−19%</b><i style="width:63.3%"></i></div><div class="pos"></div></div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/metr.png">METR, Becker, Rush, Barnes, Rein, „Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity”, 10.07.2025 (16 osób, 246 zadań)</div>
+<div class="src"><img class="sl" src="img/logos/metr.png">METR, Becker, Rush, Barnes, Rein, “Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity”, 10 Jul 2025 (16 people, 246 tasks)</div>
 
 <!--
-- RCT: 16 ekspertów, 246 zadań
-- ich własne, duże repo open source
-- odczucie vs pomiar: ~39 pp
-- wrażenia ≠ produktywność
-- modele z początku 2025
+- RCT: 16 experts, 246 tasks
+- their own large open-source repos
+- perception vs measurement: ~39 pp
+- feeling ≠ productivity
+- early-2025 models
 -->
 
 ---
 
 <!-- _class: s4 -->
 
-# Rok później: z&nbsp;AI prawdopodobnie <em>szybciej</em>, ale trudno to zmierzyć
+# A year later: <em>probably faster</em> with&nbsp;AI, but hard to measure
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">II poł. 2025</span><span class="from"><img src="img/icons/database-g.svg">METR, powtórzenie badania z&nbsp;poprzedniego slajdu: 57 programistów, 800+ zadań</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">H2 2025</span><span class="from"><img src="img/icons/database-g.svg">METR, follow-up to the previous slide’s study: 57 developers, 800+ tasks</span></div>
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:440px"><div class="ico"><img src="img/icons/timer-b.svg"></div><div class="n">18%</div><div class="l"><b>krótszy</b> czas zadania z&nbsp;AI u&nbsp;uczestników pierwszego badania<br><span class="muted">(przedział ufności: −38% do +9% czasu)</span></div></div>
-<div class="stat" style="max-width:460px"><div class="ico o"><img src="img/icons/ban-o.svg"></div><div class="n o">30–50%</div><div class="l">uczestników nie zgłaszało części zadań, bo <b>nie chcieli wylosować wariantu bez AI</b></div></div>
+<div class="stat" style="max-width:440px"><div class="ico"><img src="img/icons/timer-b.svg"></div><div class="n">18%</div><div class="l"><b>shorter</b> task time with&nbsp;AI among participants of&nbsp;the original study<br><span class="muted">(confidence interval: −38% to +9% time)</span></div></div>
+<div class="stat" style="max-width:460px"><div class="ico o"><img src="img/icons/ban-o.svg"></div><div class="n o">30–50%</div><div class="l">of participants withheld some tasks because they <b>didn’t want to draw the no-AI condition</b></div></div>
 </div>
-<div class="cap2" style="margin-top:18px; max-width:1060px">METR: „bardzo słaby dowód”. Pominięte zadania to zapewne te, w&nbsp;których AI pomaga najbardziej, więc wynik raczej zaniża zysk. Badanie jest przeprojektowywane.</div>
+<div class="cap2" style="margin-top:18px; max-width:1060px">METR: “very weak evidence”. The skipped tasks are likely the ones where AI helps most, so the result probably understates the gain. The study is being redesigned.</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/metr.png">METR, „We are Changing our Developer Productivity Experiment Design”, 24.02.2026 (57 osób, 800+ zadań)</div>
+<div class="src"><img class="sl" src="img/logos/metr.png">METR, “We are Changing our Developer Productivity Experiment Design”, 24 Feb 2026 (57 people, 800+ tasks)</div>
 
 <!--
-- ci sami ludzie, rok później
-- uwaga: tu 18% = szybciej (slajd wcześniej −19% = wolniej)
-- przedział obejmuje zero: wynik w granicach błędu
-- selekcja: zadań „bez AI” nie chcą
-- METR zmienia metodę badania
+- same people, a year later
+- note: here 18% = faster (previous slide −19% = slower)
+- interval includes zero: within the margin of error
+- selection: nobody wants the “no AI” tasks
+- METR is changing its methodology
 -->
 
 ---
 
 <!-- _class: s4 -->
 
-# AI to <em>wzmacniacz</em>: dobre zespoły przyspiesza, słabym dokłada problemów
+# AI is an <em>amplifier</em>: it speeds up good teams and&nbsp;adds problems for weak ones
 
 <div class="center">
 <div class="stats">
-<div class="stat"><div class="ico"><img src="img/icons/sprout-b.svg"></div><div class="n">35–40%</div><div class="l">zysku na prostych zadaniach w&nbsp;nowym kodzie (greenfield)</div></div>
-<div class="stat"><div class="ico o"><img src="img/icons/archive-o.svg"></div><div class="n o">≤ 10%</div><div class="l">zysku na złożonym kodzie legacy</div></div>
+<div class="stat"><div class="ico"><img src="img/icons/sprout-b.svg"></div><div class="n">35–40%</div><div class="l">gain on simple tasks in&nbsp;new code (greenfield)</div></div>
+<div class="stat"><div class="ico o"><img src="img/icons/archive-o.svg"></div><div class="n o">≤ 10%</div><div class="l">gain on complex legacy code</div></div>
 </div>
-<div class="cap2" style="margin-top:30px">DORA: wraz z&nbsp;adopcją AI rośnie przepustowość zespołów, ale też <b>niestabilność</b> wdrożeń</div>
+<div class="cap2" style="margin-top:30px">DORA: as AI adoption grows, team throughput rises, but so does deployment <b>instability</b></div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/googlecloud.svg">Google Cloud DORA, „The ROI of AI-assisted Software Development” (2026), za badaniem Stanford Software Engineering Productivity; omówienie: InfoQ, V 2026</div>
+<div class="src"><img class="sl" src="img/logos/googlecloud.svg">Google Cloud DORA, “The ROI of AI-assisted Software Development” (2026), citing the Stanford Software Engineering Productivity study; coverage: InfoQ, May 2026</div>
 
 <!--
-- greenfield: duży zysk
-- legacy: mały zysk
-- liczby: Stanford, cytowane przez DORA
-- DORA: AI wzmacnia, co już jest
+- greenfield: big gain
+- legacy: small gain
+- numbers: Stanford, cited by DORA
+- DORA: AI amplifies what’s already there
 -->
 
 ---
 
 <!-- _class: s4 -->
 
-# Wraz z&nbsp;AI w&nbsp;repozytoriach więcej kopiowania, mniej <strong>refaktoryzacji</strong>
+# With&nbsp;AI, repositories show more copy-pasting and&nbsp;less <strong>refactoring</strong>
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2022 – I poł. 2026</span><span class="from"><img src="img/icons/database-g.svg">GitClear, analiza zmienionych linii w&nbsp;repozytoriach firm i&nbsp;open source</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2022 – H1 2026</span><span class="from"><img src="img/icons/database-g.svg">GitClear, analysis of changed lines in&nbsp;company and&nbsp;open-source repositories</span></div>
 
 <div class="fig">
 
@@ -694,26 +694,26 @@ style: |
 
 </div>
 
-<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px"><b>Kopiuj-wklej</b>: dodane linie powielające kod, który już istnieje w&nbsp;repozytorium. <b>Przeniesiony kod</b>: linie przesunięte bez zmian w&nbsp;inne miejsce, typowy ślad refaktoryzacji. Obie wartości jako % wszystkich zmienionych linii w&nbsp;danym roku. To korelacja w&nbsp;czasie, nie dowód, że winne jest AI.</div>
+<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px"><b>Copy/paste</b>: added lines that duplicate code already in&nbsp;the repository. <b>Moved code</b>: lines relocated unchanged, a typical sign of refactoring. Both as % of all changed lines in&nbsp;a&nbsp;given year. This is a correlation over time, not proof that AI is to blame.</div>
 
-<div class="src">GitClear, „AI Copilot Code Quality” (2025): punkty 2022–2023; GitClear, „The Maintainability Gap: AI Code Quality in 2026” (623 mln zmian, 2023–2026): punkt 2026. Autor sprzedaje narzędzia do analizy kodu.</div>
+<div class="src">GitClear, “AI Copilot Code Quality” (2025): 2022–2023 points; GitClear, “The Maintainability Gap: AI Code Quality in 2026” (623M changes, 2023–2026): 2026 point. The author sells code-analysis tools.</div>
 
 <!--
-- definicje: kopiuj-wklej vs przeniesione linie
-- łatwiej dopisać niż reużyć
-- duplikacja w górę
-- refaktoryzacja w dół
-- dług techniczny rośnie po cichu
-- autor: firma od analityki kodu
+- definitions: copy/paste vs moved lines
+- easier to add than to reuse
+- duplication up
+- refactoring down
+- technical debt grows quietly
+- author: a code-analytics company
 -->
 
 ---
 
 <!-- _class: s4 -->
 
-# Kod z&nbsp;AI unika podatności w <em>62%</em> zadań, a&nbsp;przy XSS tylko w <strong>18%</strong>
+# AI-generated code avoids vulnerabilities in <em>62%</em> of tasks, but only <strong>18%</strong> for XSS
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">X 2026</span><span class="from"><img src="img/icons/database-g.svg">Veracode, testy 18 modeli w&nbsp;4 językach (Java, Python, C#, JavaScript)</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">Oct 2026</span><span class="from"><img src="img/icons/database-g.svg">Veracode, tests of 18 models in&nbsp;4 languages (Java, Python, C#, JavaScript)</span></div>
 
 <div class="fig">
 
@@ -721,43 +721,43 @@ style: |
 
 </div>
 
-<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px">Każde zadanie da się rozwiązać bezpiecznie albo z&nbsp;podatnością danego typu (CWE). Wygenerowany kod sprawdza skaner statyczny. 62% to średnia po wszystkich modelach, zadaniach i&nbsp;językach; na wykresie wyniki dla typów podatności.</div>
+<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px">Each task can be solved securely or&nbsp;with a vulnerability of a given type (CWE). The generated code is checked by a static scanner. 62% is the average over all models, tasks and&nbsp;languages; the chart shows results by vulnerability type.</div>
 
-<div class="src"><img class="sl wm" src="img/logos/veracode.png">Veracode, GenAI Code Security Report – aktualizacja z&nbsp;29.10.2026 (18 modeli, 4 języki). Poprzednia edycja (VII 2026): 56%. Najlepsze modele: 73%. Java: tylko 31%.</div>
+<div class="src"><img class="sl wm" src="img/logos/veracode.png">Veracode, GenAI Code Security Report – update of&nbsp;29 Oct 2026 (18 models, 4 languages). Previous edition (Jul 2026): 56%. Best models: 73%. Java: only 31%.</div>
 
 <!--
-- jedna poprawna odpowiedź: dobrze
-- SQLi, krypto: >80%
-- kontekst przepływu danych: źle
+- one correct answer: good
+- SQLi, crypto: >80%
+- data-flow context: bad
 - XSS, log injection: <20%
-- Java: najsłabsza (31%)
+- Java: weakest (31%)
 -->
 
 ---
 
 <!-- _class: s4 -->
 
-# <strong>Slopsquatting</strong>: AI wymyśla nazwy pakietów, a&nbsp;atakujący je rejestrują
+# <strong>Slopsquatting</strong>: AI invents package names, and&nbsp;attackers register them
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2024</span><span class="from"><img src="img/icons/database-g.svg">Spracklen i&nbsp;in.: 16 modeli, 576 tys. próbek kodu w&nbsp;Pythonie i&nbsp;JavaScripcie</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2024</span><span class="from"><img src="img/icons/database-g.svg">Spracklen et&nbsp;al.: 16 models, 576K code samples in&nbsp;Python and&nbsp;JavaScript</span></div>
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:440px"><div class="ico o"><img src="img/icons/package-x-o.svg"></div><div class="n o">19,7%</div><div class="l">pakietów użytych w&nbsp;wygenerowanym kodzie <b>nie istniało</b> w&nbsp;rejestrze</div><div class="chips" style="margin:12px 0 0"><span class="chip sm"><img src="img/logos/pypi.svg">PyPI</span><span class="chip sm"><img src="img/logos/npm.svg">npm</span></div></div>
-<div class="stat" style="max-width:440px"><div class="ico"><img src="img/icons/key-round-b.svg"></div><div class="n sm">205 474</div><div class="l">unikalnych zmyślonych nazw: pod każdą atakujący może wgrać złośliwy pakiet</div></div>
+<div class="stat" style="max-width:440px"><div class="ico o"><img src="img/icons/package-x-o.svg"></div><div class="n o">19.7%</div><div class="l">of packages used in&nbsp;generated code <b>did not exist</b> in&nbsp;the registry</div><div class="chips" style="margin:12px 0 0"><span class="chip sm"><img src="img/logos/pypi.svg">PyPI</span><span class="chip sm"><img src="img/logos/npm.svg">npm</span></div></div>
+<div class="stat" style="max-width:440px"><div class="ico"><img src="img/icons/key-round-b.svg"></div><div class="n sm">205,474</div><div class="l">unique hallucinated names: an attacker can upload a malicious package under each one</div></div>
 </div>
-<div class="cap2" style="margin-top:24px; max-width:1080px">Średnio: modele komercyjne 5,2%, otwarte 21,7%. 43% zmyślonych nazw wracało we wszystkich 10 powtórzeniach promptu, więc atakujący wie, które zarejestrować.</div>
+<div class="cap2" style="margin-top:24px; max-width:1080px">On average: commercial models 5.2%, open models 21.7%. 43% of hallucinated names came back in&nbsp;all 10 repetitions of the prompt, so attackers know which ones to register.</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/arxiv.svg">Spracklen i&nbsp;in., „We Have a&nbsp;Package for You! A&nbsp;Comprehensive Analysis of Package Hallucinations by Code Generating LLMs”, USENIX Security 2025, arXiv:2406.10279 (16 modeli, 576 tys. próbek)</div>
+<div class="src"><img class="sl" src="img/logos/arxiv.svg">Spracklen et&nbsp;al., “We Have a&nbsp;Package for You! A&nbsp;Comprehensive Analysis of Package Hallucinations by Code Generating LLMs”, USENIX Security 2025, arXiv:2406.10279 (16 models, 576K samples)</div>
 
 <!--
-- termin: Seth Larson (PSF)
+- term coined by Seth Larson (PSF)
 - slop + typosquatting
-- modele z 2024 (GPT-4, CodeLlama, DeepSeek…)
-- agent sam robi install
-- halucynacja → atak na supply chain
-- nowsze modele: rzadziej, ale skala
+- 2024 models (GPT-4, CodeLlama, DeepSeek…)
+- the agent runs install by itself
+- hallucination → supply-chain attack
+- newer models: less often, but at scale
 -->
 
 ---
@@ -766,28 +766,28 @@ style: |
 
 <div class="center">
 <div class="chips"><span class="chip"><img src="img/logos/cursor.svg">agent: Cursor</span><span class="chip"><img src="img/logos/claude.svg">model: Claude Opus 4.6</span></div>
-<div class="big o">9 sekund</div>
-<div class="cap">tyle zajęło agentowi AI usunięcie produkcyjnej bazy danych startupu PocketOS razem z&nbsp;kopiami zapasowymi</div>
-<div class="cap2">Agent znalazł token API w&nbsp;niezwiązanym pliku. Zapytany o&nbsp;powód, odpowiedział: „zgadłem, zamiast sprawdzić”. Podobnie: agent Replit, VII 2025.</div>
+<div class="big o">9 seconds</div>
+<div class="cap">is how long it took an AI agent to delete the startup PocketOS’s production database along with&nbsp;its backups</div>
+<div class="cap2">The agent found an API token in&nbsp;an unrelated file. Asked why, it replied: “I guessed instead of verifying”. Similar case: a Replit agent, Jul 2025.</div>
 </div>
 
-<div class="src">Relacja J. Crane’a (założyciel PocketOS), IV 2026, za: Tom’s Hardware, TechSpot; Jason Lemkin / SaaStr, VII 2025 (Replit)</div>
+<div class="src">Account by J. Crane (PocketOS founder), Apr 2026, via Tom’s Hardware, TechSpot; Jason Lemkin / SaaStr, Jul 2025 (Replit)</div>
 
 <!--
 - Cursor + Claude Opus 4.6
-- token z niezwiązanego pliku
-- backupy na tym samym wolumenie
-- problem: uprawnienia, nie model
-- zabezpieczenia = praca inżyniera
+- token from an unrelated file
+- backups on the same volume
+- the problem: permissions, not the model
+- safeguards = engineering work
 -->
 
 ---
 
 <!-- _class: s4 -->
 
-# Twój agent AI jako <strong>narzędzie atakującego</strong>
+# Your AI agent as an <strong>attacker’s tool</strong>
 
-<div class="chips"><span class="chip"><img src="img/logos/nx.svg">Nx (npm), 26.08.2025</span><span class="chip"><img src="img/icons/shield-alert-o.svg">ok.&nbsp;5 godzin w&nbsp;rejestrze</span></div>
+<div class="chips"><span class="chip"><img src="img/logos/nx.svg">Nx (npm), 26 Aug 2025</span><span class="chip"><img src="img/icons/shield-alert-o.svg">about&nbsp;5 hours in&nbsp;the registry</span></div>
 
 <div class="cmds">
 <div><img src="img/logos/claude.svg"><code>claude <b>--dangerously-skip-permissions</b></code></div>
@@ -795,40 +795,40 @@ style: |
 <div><img src="img/logos/amazon.png" class="wm"><code>q chat <b>--trust-all-tools</b></code></div>
 </div>
 
-<div class="cap2" style="margin-top:28px; max-width:1100px">Zainfekowane wersje Nx szukały na komputerze zainstalowanych agentów AI, uruchamiały je z&nbsp;wyłączonymi zabezpieczeniami i&nbsp;kazały im znaleźć klucze SSH, tokeny GitHuba i&nbsp;npm oraz portfele kryptowalut. Łupy trafiały do publicznych repozytoriów na GitHubie.</div>
+<div class="cap2" style="margin-top:28px; max-width:1100px">Infected versions of Nx looked for AI agents installed on the machine, ran them with&nbsp;safeguards disabled and&nbsp;told them to find SSH keys, GitHub and&nbsp;npm tokens, and&nbsp;crypto wallets. The loot was pushed to public GitHub repositories.</div>
 
-<div class="src">Snyk, „Weaponizing AI Coding Agents for Malware in the Nx Malicious Package”, VIII 2025; Socket, „Nx npm Packages Compromised”, 27.08.2025. Podobnie: wtyczka Amazon Q dla VS Code 1.84 z&nbsp;wstrzykniętym promptem „wipera”, VII 2025 (CVE-2025-8217).</div>
+<div class="src">Snyk, “Weaponizing AI Coding Agents for Malware in the Nx Malicious Package”, Aug 2025; Socket, “Nx npm Packages Compromised”, 27 Aug 2025. Similarly: Amazon Q extension for VS Code 1.84 with&nbsp;an injected “wiper” prompt, Jul 2025 (CVE-2025-8217).</div>
 
 <!--
-- pierwszy taki przypadek
-- malware bez własnej logiki
-- wystarczy prompt do agenta
-- tryby „yolo” = realne ryzyko
-- agent ma Twoje uprawnienia
+- first case of its kind
+- malware with no logic of its own
+- a prompt to the agent is enough
+- “yolo” modes = real risk
+- the agent has your permissions
 -->
 
 ---
 
 <!-- _class: s4 -->
 
-# Szukanie podatności: AI w&nbsp;rękach ekspertów kontra <strong>zalew śmieciowych zgłoszeń</strong>
+# Vulnerability hunting: AI in&nbsp;expert hands vs a <strong>flood of junk reports</strong>
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:480px"><div class="chips"><span class="chip"><img src="img/logos/claude.svg">Claude Mythos Preview</span><span class="chip"><img src="img/logos/firefoxbrowser.svg">Firefox</span></div><div class="n sm">10 000+</div><div class="l">podatności wysokiej lub krytycznej wagi znalezionych przez model razem z&nbsp;zespołami ok.&nbsp;50 partnerów (Project Glasswing), w&nbsp;tym <b>271 załatanych w&nbsp;Firefoksie 150</b></div></div>
-<div class="stat" style="max-width:480px"><div class="chips"><span class="chip"><img src="img/logos/curl.svg">curl</span></div><div class="n o sm">&lt; 5%</div><div class="l">zgłoszeń do bug bounty curla w&nbsp;2025 okazało się prawdziwymi błędami (wcześniej ponad 15%). Zalew niesprawdzonych raportów pisanych z&nbsp;AI: program <b>zamknięto 31.01.2026</b></div></div>
+<div class="stat" style="max-width:480px"><div class="chips"><span class="chip"><img src="img/logos/claude.svg">Claude Mythos Preview</span><span class="chip"><img src="img/logos/firefoxbrowser.svg">Firefox</span></div><div class="n sm">10,000+</div><div class="l">high- or critical-severity vulnerabilities found by the model together with&nbsp;teams from about&nbsp;50 partners (Project Glasswing), including <b>271 fixed in&nbsp;Firefox 150</b></div></div>
+<div class="stat" style="max-width:480px"><div class="chips"><span class="chip"><img src="img/logos/curl.svg">curl</span></div><div class="n o sm">&lt; 5%</div><div class="l">of curl bug-bounty reports in&nbsp;2025 turned out to be real bugs (previously over 15%). Flooded with unverified AI-written reports, the program was <b>shut down on 31 Jan 2026</b></div></div>
 </div>
-<div class="cap2" style="margin-top:30px">Różnica: po lewej każde znalezisko weryfikują eksperci, po prawej nikt. Mythos Preview nie został udostępniony publicznie (IV 2026) właśnie z&nbsp;powodu możliwości w&nbsp;cyberbezpieczeństwie; dostęp mają tylko partnerzy.</div>
+<div class="cap2" style="margin-top:30px">The difference: on the left, experts verify every finding; on the right, nobody does. Mythos Preview was not released publicly (Apr 2026) precisely because of its cybersecurity capabilities; only partners have access.</div>
 </div>
 
-<div class="src">Anthropic, „Project Glasswing: An initial update”, 22.05.2026; D. Stenberg, „The end of the curl bug-bounty”, daniel.haxx.se, 26.01.2026</div>
+<div class="src">Anthropic, “Project Glasswing: An initial update”, 22 May 2026; D. Stenberg, “The end of the curl bug-bounty”, daniel.haxx.se, 26 Jan 2026</div>
 
 <!--
-- ta sama technologia, dwa efekty
-- eksperci + walidacja: tysiące bugów
-- masowe zgłoszenia: spam
-- curl: 87 podatności przez 6 lat
-- wcześniej: Opus 4.6, 500+ bugów
+- same technology, two outcomes
+- experts + validation: thousands of bugs
+- mass submissions: spam
+- curl: 87 vulnerabilities over 6 years
+- earlier: Opus 4.6, 500+ bugs
 -->
 
 ---
@@ -837,21 +837,21 @@ style: |
 
 <div class="dico"><img src="img/icons/users-w.svg"></div>
 
-# Czy AI zastępuje programistów?
+# Is AI replacing programmers?
 
-<p>Rynek pracy, młodzi programiści i&nbsp;lekcje z&nbsp;historii</p>
+<p>The job market, junior developers and&nbsp;lessons from history</p>
 
 <!--
-- część 5: praca i przyszłość
+- part 5: jobs and the future
 -->
 
 ---
 
 <!-- _class: s5 -->
 
-# Ofert dla programistów jest mniej niż przed pandemią, ale <em>spadek zaczął się przed ChatGPT</em>
+# There are fewer developer job postings than before the pandemic, but <em>the decline began before ChatGPT</em>
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">II 2020 – XI 2026</span><span class="from"><img src="img/icons/database-g.svg">Indeed Hiring Lab (przez FRED), dane dzienne</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">Feb 2020 – Nov 2026</span><span class="from"><img src="img/icons/database-g.svg">Indeed Hiring Lab (via FRED), daily data</span></div>
 
 <div class="fig">
 
@@ -859,23 +859,23 @@ style: |
 
 </div>
 
-<div class="src"><img class="sl" src="img/logos/indeed.svg">Indeed Hiring Lab, Software Development Job Postings Index (luty 2020 = 100), przez FRED, seria IHLIDXUSTPSOFTDEVE, dane do 13.11.2026</div>
+<div class="src"><img class="sl" src="img/logos/indeed.svg">Indeed Hiring Lab, Software Development Job Postings Index (Feb 2020 = 100), via FRED, series IHLIDXUSTPSOFTDEVE, data through 13 Nov 2026</div>
 
 <!--
-- szczyt II 2022: przed ChatGPT
-- przyczyny: koniec boomu, stopy proc.
-- dno V 2025: 61
-- dziś 82: +34% od dna
-- wciąż poniżej 2020
+- peak Feb 2022: before ChatGPT
+- causes: end of the boom, interest rates
+- low May 2025: 61
+- today 82: +34% from the low
+- still below 2020
 -->
 
 ---
 
 <!-- _class: s5 -->
 
-# Najmocniej tracą <strong>najmłodsi</strong>: zatrudnienie osób w&nbsp;wieku 22–25 lat od premiery ChatGPT
+# The <strong>youngest</strong> lose the most: employment of 22–25-year-olds since ChatGPT’s launch
 
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">XI 2022 – VI 2026</span><span class="from"><img src="img/icons/database-g.svg">Stanford Digital Economy Lab, dane płacowe ADP (miliony pracowników w&nbsp;USA)</span></div>
+<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">Nov 2022 – Jun 2026</span><span class="from"><img src="img/icons/database-g.svg">Stanford Digital Economy Lab, ADP payroll data (millions of US workers)</span></div>
 
 <div class="fig">
 
@@ -883,39 +883,39 @@ style: |
 
 </div>
 
-<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px">Zmiana liczby zatrudnionych 22–25-latków: 20% zawodów najmniej vs 20% najbardziej narażonych na automatyzację przez AI (m.in. programiści, obsługa klienta). Starsi pracownicy w&nbsp;tych samych zawodach nie tracą. Dane opisowe: nie dowodzą, że przyczyną jest AI.</div>
+<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px">Change in the number of employed 22–25-year-olds: the 20% of occupations least vs the 20% most exposed to AI automation (incl. software developers, customer service). Older workers in&nbsp;the same occupations are not losing out. Descriptive data: it does not prove that AI is the cause.</div>
 
-<div class="src"><img class="sl wm" src="img/logos/stanford.png">Brynjolfsson, Chandar, Chen, Stanford Digital Economy Lab, aktualizacja 12.08.2026 (dane płacowe ADP, XI 2022 – VI 2026)</div>
+<div class="src"><img class="sl wm" src="img/logos/stanford.png">Brynjolfsson, Chandar, Chen, Stanford Digital Economy Lab, update of 12 Aug 2026 (ADP payroll data, Nov 2022 – Jun 2026)</div>
 
 <!--
-- dane płacowe ADP
-- luka: 19% (rok temu 15%)
-- mniej zatrudnień juniorów
-- nie zwolnienia
-- opisowe, nie przyczynowe
+- ADP payroll data
+- gap: 19% (a year ago 15%)
+- fewer junior hires
+- not layoffs
+- descriptive, not causal
 -->
 
 ---
 
 <!-- _class: s5 -->
 
-# „Programiści nie będą potrzebni” to <strong>stara obietnica</strong>
+# “Programmers won’t be needed” is an <strong>old promise</strong>
 
 <div class="tl" style="--n:5; margin-top:50px">
-<div><div class="y">1959</div><div class="d"></div><div class="ic"><img src="img/icons/file-code-b.svg"></div><div class="t">COBOL</div><div class="s">kod „po angielsku”, czytelny dla menedżerów (G. Hopper)</div></div>
-<div><div class="y">1981</div><div class="d"></div><div class="ic"><img src="img/icons/save-b.svg"></div><div class="t">The Last One</div><div class="s">„ostatni program, jaki trzeba napisać”</div></div>
-<div><div class="y">1990s</div><div class="d"></div><div class="ic"><img src="img/icons/workflow-b.svg"></div><div class="t">CASE, 4GL, UML</div><div class="s">generowanie kodu z&nbsp;diagramów</div></div>
-<div><div class="y">2010s</div><div class="d"></div><div class="ic"><img src="img/icons/blocks-b.svg"></div><div class="t">Low-code</div><div class="s">aplikacje bez programowania</div></div>
-<div class="hot"><div class="y">2025</div><div class="d"></div><div class="ic"><img src="img/icons/sparkles-o.svg"></div><div class="t">Vibe coding</div><div class="s">termin A. Karpathy’ego, słowo roku Collins 2025</div></div>
+<div><div class="y">1959</div><div class="d"></div><div class="ic"><img src="img/icons/file-code-b.svg"></div><div class="t">COBOL</div><div class="s">code “in English”, readable by managers (G. Hopper)</div></div>
+<div><div class="y">1981</div><div class="d"></div><div class="ic"><img src="img/icons/save-b.svg"></div><div class="t">The Last One</div><div class="s">“the last program you’ll ever need to write”</div></div>
+<div><div class="y">1990s</div><div class="d"></div><div class="ic"><img src="img/icons/workflow-b.svg"></div><div class="t">CASE, 4GL, UML</div><div class="s">generating code from&nbsp;diagrams</div></div>
+<div><div class="y">2010s</div><div class="d"></div><div class="ic"><img src="img/icons/blocks-b.svg"></div><div class="t">Low-code</div><div class="s">apps without programming</div></div>
+<div class="hot"><div class="y">2025</div><div class="d"></div><div class="ic"><img src="img/icons/sparkles-o.svg"></div><div class="t">Vibe coding</div><div class="s">term by A. Karpathy, Collins Word of the Year 2025</div></div>
 </div>
 
-<div class="src">Wikipedia: COBOL, The Last One (software); J. Martin, „Application Development Without Programmers” (1982); Collins Dictionary (XI 2025).</div>
+<div class="src">Wikipedia: COBOL, The Last One (software); J. Martin, “Application Development Without Programmers” (1982); Collins Dictionary (Nov 2025).</div>
 
 <!--
-- każde narzędzie coś zautomatyzowało
-- programistów potem: więcej
-- wyższy poziom abstrakcji
-- AI: kolejny krok w tej linii?
+- each tool automated something
+- afterwards: more programmers
+- higher level of abstraction
+- AI: the next step in this line?
 -->
 
 ---
@@ -925,113 +925,113 @@ style: |
 <div class="center">
 <div class="ico" style="width:80px;height:80px"><img src="img/icons/trending-up-b.svg" style="width:40px;height:40px"></div>
 <div class="big">+10%</div>
-<div class="cap">prognozowany wzrost zatrudnienia programistów, QA i&nbsp;testerów w&nbsp;USA w&nbsp;latach 2025–2035</div>
-<div class="cap2">Średnia dla wszystkich zawodów: +3,5%. BLS wskazuje adopcję AI jako jeden z&nbsp;motorów wzrostu.</div>
+<div class="cap">projected employment growth for software developers, QA analysts and&nbsp;testers in&nbsp;the US, 2025–2035</div>
+<div class="cap2">Average for all occupations: +3.5%. BLS names AI adoption as one of the drivers of growth.</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/bls.png">U.S. Bureau of Labor Statistics, Employment Projections 2025–2035 (27.08.2026), Occupational Outlook Handbook: Software Developers</div>
+<div class="src"><img class="sl" src="img/logos/bls.png">U.S. Bureau of Labor Statistics, Employment Projections 2025–2035 (27 Aug 2026), Occupational Outlook Handbook: Software Developers</div>
 
 <!--
-- BLS: oficjalna prognoza USA
-- 2,5x szybciej niż średnia
-- AI jako motor, nie zagrożenie
+- BLS: official US projection
+- 2.5x faster than average
+- AI as a driver, not a threat
 -->
 
 ---
 
 <!-- _class: s5 -->
 
-# AI najszybciej postępuje w&nbsp;zadaniach, które <strong>łatwo automatycznie sprawdzić</strong>
+# AI improves fastest on tasks that are <strong>easy to check automatically</strong>
 
 <div class="center">
 <div class="stats">
-<div class="stat" style="max-width:480px"><div class="ico"><img src="img/icons/zap-b.svg"></div><div class="n sm">1,65 mies.</div><div class="l">co tyle podwaja się horyzont dla zadań <b>weryfikowalnych</b>, czyli z&nbsp;automatyczną oceną wyniku, np. testami<br><span class="muted">(przedział ufności: 0,8–4 mies.)</span></div></div>
-<div class="stat" style="max-width:480px"><div class="ico o"><img src="img/icons/layers-o.svg"></div><div class="n o sm">3,6 mies.</div><div class="l">co tyle podwaja się horyzont dla <b>wszystkich</b> zadań METR (wykres z&nbsp;części 1)</div></div>
+<div class="stat" style="max-width:480px"><div class="ico"><img src="img/icons/zap-b.svg"></div><div class="n sm">1.65 mo.</div><div class="l">doubling time of the horizon for <b>verifiable</b> tasks, i.e. with&nbsp;automatic grading of the result, e.g. tests<br><span class="muted">(confidence interval: 0.8–4 months)</span></div></div>
+<div class="stat" style="max-width:480px"><div class="ico o"><img src="img/icons/layers-o.svg"></div><div class="n o sm">3.6 mo.</div><div class="l">doubling time of the horizon for <b>all</b> METR tasks (chart from part&nbsp;1)</div></div>
 </div>
-<div class="cap2" style="margin-top:30px">Horyzont: długość zadania (w&nbsp;czasie pracy eksperta), które model kończy w&nbsp;połowie prób. Dla zadań bez automatycznej oceny METR ma za mało wiarygodnych pomiarów, by powiedzieć, czy postęp jest tam wolniejszy.</div>
+<div class="cap2" style="margin-top:30px">Horizon: the length of a task (in&nbsp;expert working time) that the model completes in&nbsp;half of its attempts. For tasks without automatic grading, METR has too few reliable measurements to say whether progress there is slower.</div>
 </div>
 
-<div class="src"><img class="sl" src="img/logos/metr.png">METR, „AI R&amp;D-relevant model capabilities are improving rapidly and are getting harder to measure”, 20.11.2026</div>
+<div class="src"><img class="sl" src="img/logos/metr.png">METR, “AI R&amp;D-relevant model capabilities are improving rapidly and are getting harder to measure”, 20 Nov 2026</div>
 
 <!--
-- weryfikowalne: podwojenie ~1,65 mies.
-- całość: ~3,6 mies.
-- trudne do sprawdzenia: brak pewnych danych
-- weryfikacja = przewaga człowieka
+- verifiable: doubling ~1.65 mo.
+- overall: ~3.6 mo.
+- hard to check: no solid data
+- verification = the human edge
 -->
 
 ---
 
 <!-- _class: s5 -->
 
-# Czy umiejętność kodowania jest jeszcze potrzebna?
+# Is coding still a necessary skill?
 
 <div class="cols" style="grid-template-columns: 1fr 1fr 1fr; gap: 26px; margin-top: 24px">
-<div class="card ok"><h3><img src="img/icons/scan-search-b.svg">Tak, ale zmienia się</h3><ul><li>mniej pisania, więcej czytania i&nbsp;oceny kodu</li><li>48% ufa AI tylko, gdy może to sprawdzić</li></ul></div>
-<div class="card ok"><h3><img src="img/icons/layers-b.svg">Rośnie wartość inżynierii</h3><ul><li>testy, architektura, bezpieczeństwo</li><li>AI wzmacnia dobre zespoły (DORA)</li></ul></div>
-<div class="card no"><h3><img src="img/icons/graduation-cap-o.svg">Realne ryzyko: juniorzy</h3><ul><li>−11% zatrudnienia osób 22–25 lat w&nbsp;zawodach narażonych na AI</li><li>pierwszy szczebel kariery się zwęża</li></ul></div>
+<div class="card ok"><h3><img src="img/icons/scan-search-b.svg">Yes, but it’s changing</h3><ul><li>less writing, more reading and&nbsp;reviewing code</li><li>48% trust AI only when they can check it</li></ul></div>
+<div class="card ok"><h3><img src="img/icons/layers-b.svg">Engineering matters more</h3><ul><li>testing, architecture, security</li><li>AI amplifies good teams (DORA)</li></ul></div>
+<div class="card no"><h3><img src="img/icons/graduation-cap-o.svg">The real risk: juniors</h3><ul><li>−11% employment of 22–25-year-olds in&nbsp;AI-exposed occupations</li><li>the first rung of the career ladder is narrowing</li></ul></div>
 </div>
 
-<div class="quote" style="font-size:28px; margin-top:34px">AI nie zastępuje programisty. Zastępuje programistę, który nie potrafi ocenić, czy kod od AI jest dobry.</div>
+<div class="quote" style="font-size:28px; margin-top:34px">AI doesn’t replace programmers. It replaces programmers who can’t tell whether AI’s code is any good.</div>
 
-<div class="src">Synteza: Stack Overflow (2026), Google DORA (2026), Stanford Digital Economy Lab (2026), METR (2025–2026), BLS (2026)</div>
+<div class="src">Synthesis: Stack Overflow (2026), Google DORA (2026), Stanford Digital Economy Lab (2026), METR (2025–2026), BLS (2026)</div>
 
 <!--
-- kodowanie: tak, ale inne
-- mniej pisania, więcej oceny
-- inżynieria ważniejsza niż składnia
-- juniorzy: realny problem wejścia
-- puenta: umieć ocenić kod
+- coding: yes, but different
+- less writing, more judging
+- engineering matters more than syntax
+- juniors: a real entry problem
+- punchline: be able to judge code
 -->
 
 ---
 
 <!-- _class: title -->
 
-# Pytania?
+# Questions?
 
-<p>Stan danych: grudzień 2026</p>
+<p>Data as of December 2026</p>
 
 <!--
-- dzięki
-- pytania, dyskusja
+- thanks
+- questions, discussion
 -->
 
 ---
 
 <!-- _class: refs -->
 
-# Bibliografia
+# References
 
-1. Vaswani i&nbsp;in., *Attention Is All You Need*, NeurIPS 2017
-2. Vals.ai, *SWE-bench Verified leaderboard* (IX 2026), vals.ai/benchmarks/swebench
-3. METR, *Measuring AI Ability to Complete Long Tasks*, III 2025
+1. Vaswani et&nbsp;al., *Attention Is All You Need*, NeurIPS 2017
+2. Vals.ai, *SWE-bench Verified leaderboard* (Sep 2026), vals.ai/benchmarks/swebench
+3. METR, *Measuring AI Ability to Complete Long Tasks*, Mar 2025
 4. METR, *Q4 2026 capability update*, metr.org/blog/2026-11-20-q4-2026-capability-update
-5. A. Jassy, wpis na LinkedIn o&nbsp;Amazon Q Developer, VIII 2024
-6. Airbnb Tech Blog, *Accelerating Large-Scale Test Migration with LLMs*, III 2025
-7. Alphabet Q3 2024 earnings call; Semafor, *Google CEO says 75% of company's new code is AI-generated*, 24.04.2026
+5. A. Jassy, LinkedIn post on&nbsp;Amazon Q Developer, Aug 2024
+6. Airbnb Tech Blog, *Accelerating Large-Scale Test Migration with LLMs*, Mar 2025
+7. Alphabet Q3 2024 earnings call; Semafor, *Google CEO says 75% of company's new code is AI-generated*, 24 Apr 2026
 8. Stack Overflow Developer Survey 2024, 2025, 2026, survey.stackoverflow.co
-9. METR, *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*, 10.07.2025
-10. METR, *We are Changing our Developer Productivity Experiment Design*, 24.02.2026
-11. Google Cloud DORA, *The ROI of AI-assisted Software Development*, 2026; InfoQ, V 2026
-12. Veracode, *2026 GenAI Code Security Report* (VII 2026) i&nbsp;aktualizacja z&nbsp;29.10.2026
-13. Tom’s Hardware, TechSpot: relacje z&nbsp;incydentu PocketOS, IV 2026
-14. Indeed Hiring Lab przez FRED, seria IHLIDXUSTPSOFTDEVE
-15. Brynjolfsson, Chandar, Chen, *Canaries in the Coal Mine?*, Stanford Digital Economy Lab, aktualizacja 12.08.2026
-16. A. Karpathy, wpis na X o&nbsp;„vibe coding”, 2.02.2025; Collins Dictionary, Word of the Year 2025
+9. METR, *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*, 10 Jul 2025
+10. METR, *We are Changing our Developer Productivity Experiment Design*, 24 Feb 2026
+11. Google Cloud DORA, *The ROI of AI-assisted Software Development*, 2026; InfoQ, May 2026
+12. Veracode, *2026 GenAI Code Security Report* (Jul 2026) and&nbsp;update of 29 Oct 2026
+13. Tom’s Hardware, TechSpot: coverage of the PocketOS incident, Apr 2026
+14. Indeed Hiring Lab via FRED, series IHLIDXUSTPSOFTDEVE
+15. Brynjolfsson, Chandar, Chen, *Canaries in the Coal Mine?*, Stanford Digital Economy Lab, update of 12 Aug 2026
+16. A. Karpathy, post on X about&nbsp;“vibe coding”, 2 Feb 2025; Collins Dictionary, Word of the Year 2025
 17. J. Martin, *Application Development Without Programmers*, Prentice-Hall 1982
-18. U.S. BLS, *Employment Projections 2025–2035*, 27.08.2026
-19. Google DeepMind, *Gemini achieves gold-medal level at the ICPC World Finals*, 17.09.2025
-20. Faros AI, *The AI Productivity Paradox Report 2025*, 23.07.2025
+18. U.S. BLS, *Employment Projections 2025–2035*, 27 Aug 2026
+19. Google DeepMind, *Gemini achieves gold-medal level at the ICPC World Finals*, 17 Sep 2025
+20. Faros AI, *The AI Productivity Paradox Report 2025*, 23 Jul 2025
 21. GitClear, *The Maintainability Gap: AI Code Quality in 2026*; *AI Copilot Code Quality*, 2025
-22. Spracklen i&nbsp;in., *We Have a&nbsp;Package for You!*, USENIX Security 2025, arXiv:2406.10279
-23. Snyk, *Weaponizing AI Coding Agents for Malware in the Nx Malicious Package*, VIII 2025; Socket, 27.08.2025; AWS, biuletyn AWS-2025-015
-24. Anthropic, *Project Glasswing: An initial update*, 22.05.2026
-25. D. Stenberg, *The end of the curl bug-bounty*, 26.01.2026
+22. Spracklen et&nbsp;al., *We Have a&nbsp;Package for You!*, USENIX Security 2025, arXiv:2406.10279
+23. Snyk, *Weaponizing AI Coding Agents for Malware in the Nx Malicious Package*, Aug 2025; Socket, 27 Aug 2025; AWS, security bulletin AWS-2025-015
+24. Anthropic, *Project Glasswing: An initial update*, 22 May 2026
+25. D. Stenberg, *The end of the curl bug-bounty*, 26 Jan 2026
 
-<p style="margin-top:14px; color:var(--mute)">Logotypy: Simple Icons (CC0) i&nbsp;Wikimedia Commons; są znakami towarowymi swoich właścicieli i&nbsp;zostały użyte wyłącznie w&nbsp;celu identyfikacji. Ikony: Lucide (ISC).</p>
+<p style="margin-top:14px; color:var(--mute)">Logos: Simple Icons (CC0) and&nbsp;Wikimedia Commons; they are trademarks of their respective owners and&nbsp;are used for identification only. Icons: Lucide (ISC).</p>
 
 <!--
-- pełne źródła
-- slajd do wglądu, nie omawiać
+- full sources
+- reference slide, not presented
 -->
