@@ -10,6 +10,4 @@
 5. Dodatkowo: test dużego wytrenowanego LLM-a z kilkoma przykładami w prompcie (few-shot).
 
 **Intuicja:**
-- W rozkładzie: **prawie 100%**. Sortowanie łatwo zapisać w attention: „znajdź najmniejszą liczbę z wejścia większą od ostatnio wypisanej”. Przy powtórzeniach trzeba jeszcze liczyć wystąpienia. Wiadomo, że da się je zapisać w RASP (język opisujący, co umie transformer).
-- **Uogólnianie na dłuższe ciągi słabe:** typowe błędy to zgubiony lub zdublowany element i zła liczba powtórzeń. Zależy to mocno od kodowania pozycji (lepiej względne, np. RoPE/ALiBi).
-- Duże LLM-y sortują krótkie listy dobrze, a przy długich listach się mylą.
+Sortowanie łatwo zapisać w attention: „znajdź najmniejszą liczbę z wejścia większą od ostatnio wypisanej”, wiec powinien sie tego wyuczyc poprawnie
