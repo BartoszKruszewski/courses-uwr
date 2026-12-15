@@ -282,31 +282,6 @@ style: |
 
 <!-- _class: s1 -->
 
-# The length of tasks AI completes with&nbsp;50% success <strong>doubles every ~3.6 months</strong>
-
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">Mar 2023 – Sep 2026</span><span class="from"><img src="img/icons/database-g.svg">METR, time-horizon measurements, as of Nov 2026</span></div>
-
-<div class="fig">
-
-![h:356](img/metr_horizon.png)
-
-</div>
-
-<div class="src"><img class="sl" src="img/logos/metr.png">METR, “Measuring AI Ability to Complete Long Tasks” (Mar 2025); METR, “Q4 2026 capability update” (20 Nov 2026). New task suite (TH2) since 2026; Claude Opus 5.5: 39&nbsp;h, 95% CI 12–1253&nbsp;h.</div>
-
-<!--
-- horizon = how long the task takes an expert
-- at 50% model success rate
-- Mar 2025: about 1 h
-- Nov 2026: about 40 h
-- huge confidence interval
-- log scale!
--->
-
----
-
-<!-- _class: s1 -->
-
 # ICPC World Finals 2025: AI <em>beats</em> the&nbsp;best student teams
 
 <div class="center">
@@ -635,32 +610,6 @@ style: |
 
 <!-- _class: s4 -->
 
-# A year later: <em>probably faster</em> with&nbsp;AI, but hard to measure
-
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">H2 2025</span><span class="from"><img src="img/icons/database-g.svg">METR, follow-up to the previous slide’s study: 57 developers, 800+ tasks</span></div>
-
-<div class="center">
-<div class="stats">
-<div class="stat" style="max-width:440px"><div class="ico"><img src="img/icons/timer-b.svg"></div><div class="n">18%</div><div class="l"><b>shorter</b> task time with&nbsp;AI among participants of&nbsp;the original study<br><span class="muted">(confidence interval: −38% to +9% time)</span></div></div>
-<div class="stat" style="max-width:460px"><div class="ico o"><img src="img/icons/ban-o.svg"></div><div class="n o">30–50%</div><div class="l">of participants withheld some tasks because they <b>didn’t want to draw the no-AI condition</b></div></div>
-</div>
-<div class="cap2" style="margin-top:18px; max-width:1060px">METR: “very weak evidence”. The skipped tasks are likely the ones where AI helps most, so the result probably understates the gain. The study is being redesigned.</div>
-</div>
-
-<div class="src"><img class="sl" src="img/logos/metr.png">METR, “We are Changing our Developer Productivity Experiment Design”, 24 Feb 2026 (57 people, 800+ tasks)</div>
-
-<!--
-- same people, a year later
-- note: here 18% = faster (previous slide −19% = slower)
-- interval includes zero: within the margin of error
-- selection: nobody wants the “no AI” tasks
-- METR is changing its methodology
--->
-
----
-
-<!-- _class: s4 -->
-
 # AI is an <em>amplifier</em>: it speeds up good teams and&nbsp;adds problems for weak ones
 
 <div class="center">
@@ -678,33 +627,6 @@ style: |
 - legacy: small gain
 - numbers: Stanford, cited by DORA
 - DORA: AI amplifies what’s already there
--->
-
----
-
-<!-- _class: s4 -->
-
-# With&nbsp;AI, repositories show more copy-pasting and&nbsp;less <strong>refactoring</strong>
-
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2022 – H1 2026</span><span class="from"><img src="img/icons/database-g.svg">GitClear, analysis of changed lines in&nbsp;company and&nbsp;open-source repositories</span></div>
-
-<div class="fig">
-
-![h:300](img/gitclear.png)
-
-</div>
-
-<div class="cap2" style="margin-top:6px; max-width:none; font-size:18px"><b>Copy/paste</b>: added lines that duplicate code already in&nbsp;the repository. <b>Moved code</b>: lines relocated unchanged, a typical sign of refactoring. Both as % of all changed lines in&nbsp;a&nbsp;given year. This is a correlation over time, not proof that AI is to blame.</div>
-
-<div class="src">GitClear, “AI Copilot Code Quality” (2025): 2022–2023 points; GitClear, “The Maintainability Gap: AI Code Quality in 2026” (623M changes, 2023–2026): 2026 point. The author sells code-analysis tools.</div>
-
-<!--
-- definitions: copy/paste vs moved lines
-- easier to add than to reuse
-- duplication up
-- refactoring down
-- technical debt grows quietly
-- author: a code-analytics company
 -->
 
 ---
@@ -731,33 +653,6 @@ style: |
 - data-flow context: bad
 - XSS, log injection: <20%
 - Java: weakest (31%)
--->
-
----
-
-<!-- _class: s4 -->
-
-# <strong>Slopsquatting</strong>: AI invents package names, and&nbsp;attackers register them
-
-<div class="dl"><span class="when"><img src="img/icons/calendar-b.svg">2024</span><span class="from"><img src="img/icons/database-g.svg">Spracklen et&nbsp;al.: 16 models, 576K code samples in&nbsp;Python and&nbsp;JavaScript</span></div>
-
-<div class="center">
-<div class="stats">
-<div class="stat" style="max-width:440px"><div class="ico o"><img src="img/icons/package-x-o.svg"></div><div class="n o">19.7%</div><div class="l">of packages used in&nbsp;generated code <b>did not exist</b> in&nbsp;the registry</div><div class="chips" style="margin:12px 0 0"><span class="chip sm"><img src="img/logos/pypi.svg">PyPI</span><span class="chip sm"><img src="img/logos/npm.svg">npm</span></div></div>
-<div class="stat" style="max-width:440px"><div class="ico"><img src="img/icons/key-round-b.svg"></div><div class="n sm">205,474</div><div class="l">unique hallucinated names: an attacker can upload a malicious package under each one</div></div>
-</div>
-<div class="cap2" style="margin-top:24px; max-width:1080px">On average: commercial models 5.2%, open models 21.7%. 43% of hallucinated names came back in&nbsp;all 10 repetitions of the prompt, so attackers know which ones to register.</div>
-</div>
-
-<div class="src"><img class="sl" src="img/logos/arxiv.svg">Spracklen et&nbsp;al., “We Have a&nbsp;Package for You! A&nbsp;Comprehensive Analysis of Package Hallucinations by Code Generating LLMs”, USENIX Security 2025, arXiv:2406.10279 (16 models, 576K samples)</div>
-
-<!--
-- term coined by Seth Larson (PSF)
-- slop + typosquatting
-- 2024 models (GPT-4, CodeLlama, DeepSeek…)
-- the agent runs install by itself
-- hallucination → supply-chain attack
-- newer models: less often, but at scale
 -->
 
 ---
@@ -805,30 +700,6 @@ style: |
 - a prompt to the agent is enough
 - “yolo” modes = real risk
 - the agent has your permissions
--->
-
----
-
-<!-- _class: s4 -->
-
-# Vulnerability hunting: AI in&nbsp;expert hands vs a <strong>flood of junk reports</strong>
-
-<div class="center">
-<div class="stats">
-<div class="stat" style="max-width:480px"><div class="chips"><span class="chip"><img src="img/logos/claude.svg">Claude Mythos Preview</span><span class="chip"><img src="img/logos/firefoxbrowser.svg">Firefox</span></div><div class="n sm">10,000+</div><div class="l">high- or critical-severity vulnerabilities found by the model together with&nbsp;teams from about&nbsp;50 partners (Project Glasswing), including <b>271 fixed in&nbsp;Firefox 150</b></div></div>
-<div class="stat" style="max-width:480px"><div class="chips"><span class="chip"><img src="img/logos/curl.svg">curl</span></div><div class="n o sm">&lt; 5%</div><div class="l">of curl bug-bounty reports in&nbsp;2025 turned out to be real bugs (previously over 15%). Flooded with unverified AI-written reports, the program was <b>shut down on 31 Jan 2026</b></div></div>
-</div>
-<div class="cap2" style="margin-top:30px">The difference: on the left, experts verify every finding; on the right, nobody does. Mythos Preview was not released publicly (Apr 2026) precisely because of its cybersecurity capabilities; only partners have access.</div>
-</div>
-
-<div class="src">Anthropic, “Project Glasswing: An initial update”, 22 May 2026; D. Stenberg, “The end of the curl bug-bounty”, daniel.haxx.se, 26 Jan 2026</div>
-
-<!--
-- same technology, two outcomes
-- experts + validation: thousands of bugs
-- mass submissions: spam
-- curl: 87 vulnerabilities over 6 years
-- earlier: Opus 4.6, 500+ bugs
 -->
 
 ---
@@ -941,29 +812,6 @@ style: |
 
 <!-- _class: s5 -->
 
-# AI improves fastest on tasks that are <strong>easy to check automatically</strong>
-
-<div class="center">
-<div class="stats">
-<div class="stat" style="max-width:480px"><div class="ico"><img src="img/icons/zap-b.svg"></div><div class="n sm">1.65 mo.</div><div class="l">doubling time of the horizon for <b>verifiable</b> tasks, i.e. with&nbsp;automatic grading of the result, e.g. tests<br><span class="muted">(confidence interval: 0.8–4 months)</span></div></div>
-<div class="stat" style="max-width:480px"><div class="ico o"><img src="img/icons/layers-o.svg"></div><div class="n o sm">3.6 mo.</div><div class="l">doubling time of the horizon for <b>all</b> METR tasks (chart from part&nbsp;1)</div></div>
-</div>
-<div class="cap2" style="margin-top:30px">Horizon: the length of a task (in&nbsp;expert working time) that the model completes in&nbsp;half of its attempts. For tasks without automatic grading, METR has too few reliable measurements to say whether progress there is slower.</div>
-</div>
-
-<div class="src"><img class="sl" src="img/logos/metr.png">METR, “AI R&amp;D-relevant model capabilities are improving rapidly and are getting harder to measure”, 20 Nov 2026</div>
-
-<!--
-- verifiable: doubling ~1.65 mo.
-- overall: ~3.6 mo.
-- hard to check: no solid data
-- verification = the human edge
--->
-
----
-
-<!-- _class: s5 -->
-
 # Is coding still a necessary skill?
 
 <div class="cols" style="grid-template-columns: 1fr 1fr 1fr; gap: 26px; margin-top: 24px">
@@ -974,7 +822,7 @@ style: |
 
 <div class="quote" style="font-size:28px; margin-top:34px">AI doesn’t replace programmers. It replaces programmers who can’t tell whether AI’s code is any good.</div>
 
-<div class="src">Synthesis: Stack Overflow (2026), Google DORA (2026), Stanford Digital Economy Lab (2026), METR (2025–2026), BLS (2026)</div>
+<div class="src">Synthesis: Stack Overflow (2026), Google DORA (2026), Stanford Digital Economy Lab (2026), METR (2025), BLS (2026)</div>
 
 <!--
 - coding: yes, but different
@@ -1005,29 +853,22 @@ style: |
 
 1. Vaswani et&nbsp;al., *Attention Is All You Need*, NeurIPS 2017
 2. Vals.ai, *SWE-bench Verified leaderboard* (Sep 2026), vals.ai/benchmarks/swebench
-3. METR, *Measuring AI Ability to Complete Long Tasks*, Mar 2025
-4. METR, *Q4 2026 capability update*, metr.org/blog/2026-11-20-q4-2026-capability-update
-5. A. Jassy, LinkedIn post on&nbsp;Amazon Q Developer, Aug 2024
-6. Airbnb Tech Blog, *Accelerating Large-Scale Test Migration with LLMs*, Mar 2025
-7. Alphabet Q3 2024 earnings call; Semafor, *Google CEO says 75% of company's new code is AI-generated*, 24 Apr 2026
-8. Stack Overflow Developer Survey 2024, 2025, 2026, survey.stackoverflow.co
-9. METR, *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*, 10 Jul 2025
-10. METR, *We are Changing our Developer Productivity Experiment Design*, 24 Feb 2026
-11. Google Cloud DORA, *The ROI of AI-assisted Software Development*, 2026; InfoQ, May 2026
-12. Veracode, *2026 GenAI Code Security Report* (Jul 2026) and&nbsp;update of 29 Oct 2026
-13. Tom’s Hardware, TechSpot: coverage of the PocketOS incident, Apr 2026
-14. Indeed Hiring Lab via FRED, series IHLIDXUSTPSOFTDEVE
-15. Brynjolfsson, Chandar, Chen, *Canaries in the Coal Mine?*, Stanford Digital Economy Lab, update of 12 Aug 2026
-16. A. Karpathy, post on X about&nbsp;“vibe coding”, 2 Feb 2025; Collins Dictionary, Word of the Year 2025
-17. J. Martin, *Application Development Without Programmers*, Prentice-Hall 1982
-18. U.S. BLS, *Employment Projections 2025–2035*, 27 Aug 2026
-19. Google DeepMind, *Gemini achieves gold-medal level at the ICPC World Finals*, 17 Sep 2025
-20. Faros AI, *The AI Productivity Paradox Report 2025*, 23 Jul 2025
-21. GitClear, *The Maintainability Gap: AI Code Quality in 2026*; *AI Copilot Code Quality*, 2025
-22. Spracklen et&nbsp;al., *We Have a&nbsp;Package for You!*, USENIX Security 2025, arXiv:2406.10279
-23. Snyk, *Weaponizing AI Coding Agents for Malware in the Nx Malicious Package*, Aug 2025; Socket, 27 Aug 2025; AWS, security bulletin AWS-2025-015
-24. Anthropic, *Project Glasswing: An initial update*, 22 May 2026
-25. D. Stenberg, *The end of the curl bug-bounty*, 26 Jan 2026
+3. A. Jassy, LinkedIn post on&nbsp;Amazon Q Developer, Aug 2024
+4. Airbnb Tech Blog, *Accelerating Large-Scale Test Migration with LLMs*, Mar 2025
+5. Alphabet Q3 2024 earnings call; Semafor, *Google CEO says 75% of company's new code is AI-generated*, 24 Apr 2026
+6. Stack Overflow Developer Survey 2024, 2025, 2026, survey.stackoverflow.co
+7. METR, *Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity*, 10 Jul 2025
+8. Google Cloud DORA, *The ROI of AI-assisted Software Development*, 2026; InfoQ, May 2026
+9. Veracode, *2026 GenAI Code Security Report* (Jul 2026) and&nbsp;update of 29 Oct 2026
+10. Tom’s Hardware, TechSpot: coverage of the PocketOS incident, Apr 2026
+11. Indeed Hiring Lab via FRED, series IHLIDXUSTPSOFTDEVE
+12. Brynjolfsson, Chandar, Chen, *Canaries in the Coal Mine?*, Stanford Digital Economy Lab, update of 12 Aug 2026
+13. A. Karpathy, post on X about&nbsp;“vibe coding”, 2 Feb 2025; Collins Dictionary, Word of the Year 2025
+14. J. Martin, *Application Development Without Programmers*, Prentice-Hall 1982
+15. U.S. BLS, *Employment Projections 2025–2035*, 27 Aug 2026
+16. Google DeepMind, *Gemini achieves gold-medal level at the ICPC World Finals*, 17 Sep 2025
+17. Faros AI, *The AI Productivity Paradox Report 2025*, 23 Jul 2025
+18. Snyk, *Weaponizing AI Coding Agents for Malware in the Nx Malicious Package*, Aug 2025; Socket, 27 Aug 2025; AWS, security bulletin AWS-2025-015
 
 <p style="margin-top:14px; color:var(--mute)">Logos: Simple Icons (CC0) and&nbsp;Wikimedia Commons; they are trademarks of their respective owners and&nbsp;are used for identification only. Icons: Lucide (ISC).</p>
 
